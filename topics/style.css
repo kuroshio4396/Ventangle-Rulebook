@@ -1,0 +1,265 @@
+/* 堕天特区Ventangle规则书 - 经典蓝白正文样式（兼容 5echm 语义规范） */
+html, body {
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, Helvetica, sans-serif;
+}
+
+/* 标题颜色（经典深海蓝） */
+h1, h2, h3 {
+  color: #1b4d89;
+}
+h2 {
+  border-bottom: 2px solid #cfe0f2;
+  padding-bottom: 6px;
+}
+h3 {
+  border-bottom: 1px solid #d9e7f5;
+  padding-bottom: 4px;
+  margin-top: 22px;
+}
+
+/* 列表聚拢 */
+ul, ol, blockquote {
+  margin-left: 24px;
+}
+blockquote {
+  margin: 12px 0 12px 16px;
+  padding: 8px 14px;
+  border-left: 3px solid #1d5fa7;
+  background: #f2f7fd;
+  color: #2c3e50;
+}
+
+/* 题记副标题 */
+p.sum {
+  color: #46658a;
+  font-style: italic;
+  margin-top: -6px;
+  margin-bottom: 14px;
+}
+
+/* 行内语义高亮（保留 5echm 约定） */
+u {
+  color: #0f766e;
+  font-weight: bold;
+  text-decoration: none;
+}
+u em, u i {
+  color: #5b4bc4;
+  font-style: italic;
+  font-weight: bold;
+}
+em u, i u {
+  color: #1d5fa7;
+  font-style: normal;
+  font-weight: bold;
+}
+b u, u b, strong u, u strong {
+  color: #c2410c;
+  font-style: normal;
+  font-weight: bold;
+}
+
+/* 能力/术法条目标题使用 h4 */
+h4 {
+  color: #1d5fa7;
+  font-size: 125%;
+  margin: 18px 0 6px;
+}
+
+/* 怪物/敌对NPC数据卡标题使用 div h5 */
+div h5 {
+  color: #1b4d89;
+  font-weight: bold;
+  font-size: 130%;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+/* 装备/武器条目使用 h6 */
+h6 {
+  color: #1558a0;
+  font-size: 110%;
+  margin: 14px 0 4px;
+}
+
+/* 居中规则说明框 */
+div.center {
+  border: 1px solid #7aa7d9;
+  border-left: 4px solid #1d5fa7;
+  padding: 12px 18px;
+  margin: 14px 0;
+  background-color: #eef6fc;
+  border-radius: 6px;
+}
+
+/* 通用表格 */
+table.part, table.center {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0 18px;
+  font-size: 95%;
+}
+table.part th, table.part td, table.center th, table.center td {
+  border: 1px solid #cfe0f2;
+  padding: 7px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+table.part th, table.center th {
+  background: #e6f0fa;
+  color: #154882;
+  font-weight: 700;
+}
+table.part tr:nth-child(even) td {
+  background: #f7fbff;
+}
+
+/* Ventangle 专属卡片组件（能力卡 / 装备卡 / 武器定制卡 / 敌对NPC卡） */
+.vt-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+  margin: 14px 0 20px;
+}
+.vt-card {
+  border: 1px solid #b8d1ec;
+  border-radius: 8px;
+  background: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(27, 77, 137, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+.vt-card-head {
+  background: linear-gradient(135deg, #1b4d89 0%, #2b6cb0 100%);
+  color: #ffffff;
+  padding: 8px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.vt-card-title {
+  font-weight: 700;
+  font-size: 1.05em;
+  margin: 0;
+  color: #ffffff;
+}
+.vt-card-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.8em;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.vt-card-body {
+  padding: 12px 14px;
+  flex: 1;
+}
+.vt-card-body p {
+  margin: 6px 0;
+}
+.vt-card-flavor {
+  margin-top: 10px !important;
+  padding-top: 8px;
+  border-top: 1px dashed #d3e3f4;
+  color: #556d88;
+  font-style: italic;
+  font-size: 0.92em;
+}
+.vt-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 14px;
+}
+.vt-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #e6f1fb;
+  color: #154882;
+  border: 1px solid #bfd7f0;
+  font-size: 0.86em;
+  font-weight: 600;
+}
+.vt-portrait {
+  max-width: 360px;
+  width: 100%;
+  height: auto;
+  border: 1px solid #bfd7f0;
+  border-radius: 8px;
+  margin: 8px 0 14px;
+  box-shadow: 0 3px 10px rgba(27, 77, 137, 0.12);
+}
+.vt-quotes {
+  margin: 12px 0;
+  padding: 10px 14px;
+  background: #f3f8fd;
+  border-left: 3px solid #2b6cb0;
+  border-radius: 0 6px 6px 0;
+  color: #334e68;
+}
+.vt-quotes p {
+  margin: 6px 0;
+}
+
+/* 数据卡框 */
+div.stat-block {
+  margin: 12px 0 18px;
+  max-width: 680px;
+  background-color: #f7fbff;
+  padding: 14px 16px;
+  border: 2px solid #5c8ec4;
+  border-top: 4px solid #1b4d89;
+  border-radius: 6px;
+  font-size: 98%;
+}
+
+/* 暗色主题兼容 */
+:root[data-webhelp-theme="dark"] h1,
+:root[data-webhelp-theme="dark"] h2,
+:root[data-webhelp-theme="dark"] h3,
+:root[data-webhelp-theme="dark"] h4,
+:root[data-webhelp-theme="dark"] h6,
+:root[data-webhelp-theme="dark"] div h5 {
+  color: #7bb4fa;
+  border-color: #2d4360;
+}
+:root[data-webhelp-theme="dark"] .vt-card {
+  background: #1b222c;
+  border-color: #2d4360;
+}
+:root[data-webhelp-theme="dark"] .vt-card-head {
+  background: linear-gradient(135deg, #1b3d6e 0%, #24518f 100%);
+}
+:root[data-webhelp-theme="dark"] .vt-card-flavor {
+  border-top-color: #2d4360;
+  color: #9cb3cc;
+}
+:root[data-webhelp-theme="dark"] .vt-pill {
+  background: #1a2d47;
+  color: #9ac6fb;
+  border-color: #2d4d75;
+}
+:root[data-webhelp-theme="dark"] blockquote,
+:root[data-webhelp-theme="dark"] .vt-quotes,
+:root[data-webhelp-theme="dark"] div.center {
+  background: #162233;
+  border-color: #355a8a;
+  color: #d6e4f2;
+}
+:root[data-webhelp-theme="dark"] div.stat-block {
+  background: #18212d;
+  border-color: #33547d;
+}
+:root[data-webhelp-theme="dark"] table.part th,
+:root[data-webhelp-theme="dark"] table.center th {
+  background: #1b2c42;
+  color: #9ac6fb;
+}
+:root[data-webhelp-theme="dark"] table.part tr:nth-child(even) td {
+  background: #17202b;
+}
