@@ -1,0 +1,46 @@
+<!-- coding: utf-8 -->
+<html>
+<head><meta charset="utf-8">
+<title>内容撰写模板与语义规范</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../stat-block.css">
+<script id="webhelpPrepaint" src="../../assets/webhelp-prepaint.js" data-webhelp-kind="topic"></script>
+<link id="webhelpTopicStyles" rel="stylesheet" href="../../assets/webhelp-topic.css">
+<link id="webhelpContentEnhanceStyles" rel="stylesheet" href="../../assets/content-enhance.css">
+<script id="webhelpContentEnhanceScript" src="../../assets/content-enhance.js" defer></script>
+<script src="../../webhelp-content-bridge.js"></script>
+</head>
+<body>
+<h2>内容撰写模板与语义规范</h2>
+<p class="sum">与 5echm 完全一致的 HTML 语义标签与样式表约定（<code>style.css</code> + <code>stat-block.css</code>）</p>
+
+<h3>一、行内语义高亮约定</h3>
+<ul>
+  <li><code>&lt;u&gt;术语&lt;/u&gt;</code> → <u>规则术语（绿色加粗）</u>，如 <u>等级判定</u>、<u>业力判定</u>、<u>负面状态(BS)</u></li>
+  <li><code>&lt;u&gt;&lt;em&gt;能力/术法&lt;/em&gt;&lt;/u&gt;</code> → <u><em>能力/术法/仪式（紫色斜体）</em></u></li>
+  <li><code>&lt;em&gt;&lt;u&gt;装备/道具&lt;/u&gt;&lt;/em&gt;</code> → <em><u>电子装备/武器/道具（蓝色加粗）</u></em></li>
+  <li><code>&lt;strong&gt;&lt;u&gt;敌对NPC&lt;/u&gt;&lt;/strong&gt;</code> → <strong><u>敌对NPC/大妖（红橙加粗）</u></strong></li>
+</ul>
+
+<h3>二、块级标题约定</h3>
+<h4>示例能力 / 术法条目（使用 h4）</h4>
+<p>适用系别：斗争 / 消耗：— / 时机：主动。此处填写能力规则正文。</p>
+
+<h6>示例武器 / 装备条目（使用 h6）</h6>
+<p>价格：10 信用点 / 射程：近距 / 能力：破甲。此处填写装备详情。</p>
+
+<h3>三、数据卡框示例（<code>div.stat-block</code>）</h3>
+<div class="stat-block">
+  <h5>示例敌对NPC（使用 h5）</h5>
+  <p class="sub-line">属性：人 / 威胁等级 1</p>
+  <table class="stat-abilities">
+    <tr><th>肉体</th><th>技术</th><th>精神</th><th>魅力</th><th>耐力</th><th>业力</th></tr>
+    <tr><td class="c1">4</td><td class="c2">3</td><td class="c3">2</td><td class="c4">2</td><td class="c1">18</td><td class="c2">2</td></tr>
+  </table>
+  <h6>特性</h6>
+  <p><strong>赛博义眼。</strong>进行侦察相关的<u>等级判定</u>时获得<u>优势</u>。</p>
+  <h6>动作</h6>
+  <p><strong>手枪射击。</strong>使用<em><u>制式手枪</u></em>攻击中距内一名目标。</p>
+</div>
+</body>
+</html>
