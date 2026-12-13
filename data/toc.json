@@ -1,0 +1,2259 @@
+[
+  {
+    "title": "写在前面",
+    "topic": "写在前面.html"
+  },
+  {
+    "title": "本书速查",
+    "topic": "速查/资源简写.htm",
+    "children": [
+      {
+        "title": "追猎者速查",
+        "topic": "速查/追猎者速查.htm",
+        "children": [
+          {
+            "title": "制作追猎者",
+            "topic": "核心规则书/个人档案夹/制作追猎者.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "64"
+          },
+          {
+            "title": "模板追猎者（20人）",
+            "topic": "核心规则书/追猎者档案夹/模板追猎者.htm",
+            "children": [
+              {
+                "title": "01 穷命恶徒（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/01-穷命恶徒.htm"
+              },
+              {
+                "title": "02 取予有节（作战）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/02-取予有节.htm"
+              },
+              {
+                "title": "03 地狱狂狮（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/03-地狱狂狮.htm"
+              },
+              {
+                "title": "04 量化法则（万能）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/04-量化法则.htm"
+              },
+              {
+                "title": "05 谢幕清单（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/05-谢幕清单.htm"
+              },
+              {
+                "title": "06 湛蓝华彩（万能）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/06-湛蓝华彩.htm"
+              },
+              {
+                "title": "07 神哭鬼泣（后援）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/07-神哭鬼泣.htm"
+              },
+              {
+                "title": "08 圣难净土（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/08-圣难净土.htm"
+              },
+              {
+                "title": "09 浮生掠影（色情）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/09-浮生掠影.htm"
+              },
+              {
+                "title": "10 真红循环（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/10-真红循环.htm"
+              },
+              {
+                "title": "11 逐火飞蛾（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/11-逐火飞蛾.htm"
+              },
+              {
+                "title": "12 斯库拉（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/12-斯库拉.htm"
+              },
+              {
+                "title": "13 隔世荒主（嗜虐）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/13-隔世荒主.htm"
+              },
+              {
+                "title": "14 Z0（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/14-Z0.htm"
+              },
+              {
+                "title": "15 破天强袭（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/15-破天强袭.htm"
+              },
+              {
+                "title": "16 嗜血狂奔（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/16-嗜血狂奔.htm"
+              },
+              {
+                "title": "17 狐踪匿影（作战）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/17-狐踪匿影.htm"
+              },
+              {
+                "title": "18 捷格加廖夫（狙击）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/18-捷格加廖夫.htm"
+              },
+              {
+                "title": "19 置换反应（突袭）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/19-置换反应.htm"
+              },
+              {
+                "title": "20 跃动闪光（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/20-跃动闪光.htm"
+              }
+            ]
+          },
+          {
+            "title": "出身速查（核心）",
+            "children": [
+              {
+                "title": "野路子 Irregular",
+                "topic": "核心规则书/个人档案夹/出身/野路子.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "76"
+              },
+              {
+                "title": "老江湖 Professional",
+                "topic": "核心规则书/个人档案夹/出身/老江湖.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "77"
+              },
+              {
+                "title": "古血统 Elder Blood",
+                "topic": "核心规则书/个人档案夹/出身/古血统.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "78"
+              },
+              {
+                "title": "换身灵 Changeling",
+                "topic": "核心规则书/个人档案夹/出身/换身灵.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "79"
+              },
+              {
+                "title": "永恒者 ELF",
+                "topic": "核心规则书/个人档案夹/出身/永恒者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "80"
+              },
+              {
+                "title": "人造人 Automata",
+                "topic": "核心规则书/个人档案夹/出身/人造人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "81"
+              },
+              {
+                "title": "魅魔 Succubus",
+                "topic": "核心规则书/个人档案夹/出身/魅魔.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "82"
+              },
+              {
+                "title": "吸血鬼 Vampire",
+                "topic": "核心规则书/个人档案夹/出身/吸血鬼.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "83"
+              },
+              {
+                "title": "神使者 Apostle",
+                "topic": "核心规则书/个人档案夹/出身/神使者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "84"
+              },
+              {
+                "title": "现人神 Avatar",
+                "topic": "核心规则书/个人档案夹/出身/现人神.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "85"
+              }
+            ]
+          },
+          {
+            "title": "职业速查（核心）",
+            "children": [
+              {
+                "title": "破局手 Fighter",
+                "topic": "核心规则书/个人档案夹/职业/破局手.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "86"
+              },
+              {
+                "title": "护卫者 Soldier",
+                "topic": "核心规则书/个人档案夹/职业/护卫者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "87"
+              },
+              {
+                "title": "神枪手 Gunner",
+                "topic": "核心规则书/个人档案夹/职业/神枪手.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "88"
+              },
+              {
+                "title": "暗杀者 Assassin",
+                "topic": "核心规则书/个人档案夹/职业/暗杀者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "89"
+              },
+              {
+                "title": "魔术师 Magi",
+                "topic": "核心规则书/个人档案夹/职业/魔术师.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "90"
+              },
+              {
+                "title": "妖术师 Witch",
+                "topic": "核心规则书/个人档案夹/职业/妖术师.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "91"
+              },
+              {
+                "title": "调停人 Fixer",
+                "topic": "核心规则书/个人档案夹/职业/调停人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "92"
+              },
+              {
+                "title": "探秘人 Seeker",
+                "topic": "核心规则书/个人档案夹/职业/探秘人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "93"
+              },
+              {
+                "title": "风流客 Bitch",
+                "topic": "核心规则书/个人档案夹/职业/风流客.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "94"
+              },
+              {
+                "title": "洗脑师 Dominant",
+                "topic": "核心规则书/个人档案夹/职业/洗脑师.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "95"
+              }
+            ]
+          },
+          {
+            "title": "追加选项（二扩）",
+            "children": [
+              {
+                "title": "素人（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/素人.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "15"
+              },
+              {
+                "title": "人造人（二扩）（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/人造人.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "17"
+              },
+              {
+                "title": "修格斯（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/修格斯.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "19"
+              },
+              {
+                "title": "海栖（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/海栖.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "21"
+              },
+              {
+                "title": "传令官（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/传令官.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "23"
+              },
+              {
+                "title": "哥布林之子（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/哥布林之子.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "25"
+              },
+              {
+                "title": "鬼嗣（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/鬼嗣.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "27"
+              },
+              {
+                "title": "偶像（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/偶像.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "29"
+              },
+              {
+                "title": "从仆（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/从仆.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "31"
+              },
+              {
+                "title": "骑士（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/骑士.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "33"
+              },
+              {
+                "title": "驭手（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/驭手.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "35"
+              },
+              {
+                "title": "技师（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/技师.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "37"
+              },
+              {
+                "title": "唤兽（EXP2）",
+                "topic": "规则扩展二扩/HunterFolder/唤兽.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "39"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "能力与术法速查",
+        "topic": "速查/能力与术法速查.htm",
+        "children": [
+          {
+            "title": "核心能力系别（CRB）",
+            "children": [
+              {
+                "title": "俗世",
+                "topic": "核心规则书/系统档案夹/能力列表/俗世.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "130"
+              },
+              {
+                "title": "斗争",
+                "topic": "核心规则书/系统档案夹/能力列表/斗争.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "131"
+              },
+              {
+                "title": "枪艺",
+                "topic": "核心规则书/系统档案夹/能力列表/枪艺.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "132"
+              },
+              {
+                "title": "死神",
+                "topic": "核心规则书/系统档案夹/能力列表/死神.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "133"
+              },
+              {
+                "title": "幻惑",
+                "topic": "核心规则书/系统档案夹/能力列表/幻惑.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "134"
+              },
+              {
+                "title": "淫魔",
+                "topic": "核心规则书/系统档案夹/能力列表/淫魔.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "135"
+              },
+              {
+                "title": "咒术",
+                "topic": "核心规则书/系统档案夹/能力列表/咒术.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "136"
+              },
+              {
+                "title": "暗黑",
+                "topic": "核心规则书/系统档案夹/能力列表/暗黑.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "137"
+              },
+              {
+                "title": "祝福",
+                "topic": "核心规则书/系统档案夹/能力列表/祝福.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "138"
+              },
+              {
+                "title": "混沌",
+                "topic": "核心规则书/系统档案夹/能力列表/混沌.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "139"
+              }
+            ]
+          },
+          {
+            "title": "扩展能力系别（EXP2）",
+            "children": [
+              {
+                "title": "泛用（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/泛用.htm"
+              },
+              {
+                "title": "技术（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/技术.htm"
+              },
+              {
+                "title": "野兽（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/野兽.htm"
+              },
+              {
+                "title": "俗世（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/俗世.htm"
+              },
+              {
+                "title": "斗争（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/斗争.htm"
+              },
+              {
+                "title": "铳剧（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/铳剧.htm"
+              },
+              {
+                "title": "死神（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/死神.htm"
+              },
+              {
+                "title": "幻惑（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/幻惑.htm"
+              },
+              {
+                "title": "淫魔（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/淫魔.htm"
+              },
+              {
+                "title": "咒术（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/咒术.htm"
+              },
+              {
+                "title": "暗黑（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/暗黑.htm"
+              },
+              {
+                "title": "祝福（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/祝福.htm"
+              },
+              {
+                "title": "混沌（二扩）",
+                "topic": "规则扩展二扩/ExpansionFolder/混沌.htm"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "装备与武装速查",
+        "topic": "速查/装备与武装速查.htm",
+        "children": [
+          {
+            "title": "核心装备与武器（CRB）",
+            "children": [
+              {
+                "title": "电子装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/电子装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "96"
+              },
+              {
+                "title": "魔术装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/魔术装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "97"
+              },
+              {
+                "title": "生化装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/生化装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "98"
+              },
+              {
+                "title": "纳米装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/纳米装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "99"
+              },
+              {
+                "title": "道具",
+                "topic": "核心规则书/个人档案夹/装备与武装/道具.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "100"
+              },
+              {
+                "title": "利器",
+                "topic": "核心规则书/个人档案夹/装备与武装/利器.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "102"
+              },
+              {
+                "title": "格斗",
+                "topic": "核心规则书/个人档案夹/装备与武装/格斗.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "103"
+              },
+              {
+                "title": "手枪",
+                "topic": "核心规则书/个人档案夹/装备与武装/手枪.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "104"
+              },
+              {
+                "title": "突击步枪",
+                "topic": "核心规则书/个人档案夹/装备与武装/突击步枪.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "105"
+              },
+              {
+                "title": "狙击步枪",
+                "topic": "核心规则书/个人档案夹/装备与武装/狙击步枪.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "106"
+              },
+              {
+                "title": "法杖",
+                "topic": "核心规则书/个人档案夹/装备与武装/法杖.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "107"
+              },
+              {
+                "title": "祸鞭",
+                "topic": "核心规则书/个人档案夹/装备与武装/祸鞭.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "108"
+              },
+              {
+                "title": "诱惑",
+                "topic": "核心规则书/个人档案夹/装备与武装/诱惑.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "109"
+              },
+              {
+                "title": "圣物",
+                "topic": "核心规则书/个人档案夹/装备与武装/圣物.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "110"
+              },
+              {
+                "title": "强化服",
+                "topic": "核心规则书/个人档案夹/装备与武装/强化服.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "111"
+              }
+            ]
+          },
+          {
+            "title": "二扩改造与武装（EXP2）",
+            "children": [
+              {
+                "title": "赛博改造物",
+                "topic": "规则扩展二扩/TacticsFolder/赛博改造物.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "43"
+              },
+              {
+                "title": "法术改造物",
+                "topic": "规则扩展二扩/TacticsFolder/法术改造物.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "44"
+              },
+              {
+                "title": "生体改造物",
+                "topic": "规则扩展二扩/TacticsFolder/生体改造物.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "45"
+              },
+              {
+                "title": "纳米改造物",
+                "topic": "规则扩展二扩/TacticsFolder/纳米改造物.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "46"
+              },
+              {
+                "title": "道具（二扩）",
+                "topic": "规则扩展二扩/TacticsFolder/道具.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "47"
+              },
+              {
+                "title": "弓",
+                "topic": "规则扩展二扩/TacticsFolder/弓.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "49"
+              },
+              {
+                "title": "战友",
+                "topic": "规则扩展二扩/TacticsFolder/战友.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "51"
+              },
+              {
+                "title": "载具",
+                "topic": "规则扩展二扩/TacticsFolder/载具.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "53"
+              },
+              {
+                "title": "刀剑",
+                "topic": "规则扩展二扩/TacticsFolder/刀剑.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "55"
+              },
+              {
+                "title": "武术",
+                "topic": "规则扩展二扩/TacticsFolder/武术.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "56"
+              },
+              {
+                "title": "手枪（二扩）",
+                "topic": "规则扩展二扩/TacticsFolder/手枪.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "57"
+              },
+              {
+                "title": "突击步枪（二扩）",
+                "topic": "规则扩展二扩/TacticsFolder/突击步枪.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "58"
+              },
+              {
+                "title": "狙击步枪（二扩）",
+                "topic": "规则扩展二扩/TacticsFolder/狙击步枪.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "59"
+              },
+              {
+                "title": "法杖（二扩）",
+                "topic": "规则扩展二扩/TacticsFolder/法杖.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "60"
+              },
+              {
+                "title": "咒鞭",
+                "topic": "规则扩展二扩/TacticsFolder/咒鞭.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "61"
+              },
+              {
+                "title": "诱惑（二扩）",
+                "topic": "规则扩展二扩/TacticsFolder/诱惑.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "62"
+              },
+              {
+                "title": "遗物",
+                "topic": "规则扩展二扩/TacticsFolder/遗物.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "63"
+              },
+              {
+                "title": "装甲服",
+                "topic": "规则扩展二扩/TacticsFolder/装甲服.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "64"
+              },
+              {
+                "title": "NPC改装",
+                "topic": "规则扩展二扩/TacticsFolder/NPC改装.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "65"
+              },
+              {
+                "title": "特制弹药",
+                "topic": "规则扩展二扩/TacticsFolder/特制弹药.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "67"
+              },
+              {
+                "title": "追加神祇表",
+                "topic": "规则扩展二扩/TacticsFolder/追加神祇表.htm",
+                "source": "规则扩展：二扩 v1.0",
+                "pdf_page": "69"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "敌对NPC速查",
+        "topic": "速查/敌对NPC速查.htm",
+        "children": [
+          {
+            "title": "敌对NPC总则与定制（CRB）",
+            "topic": "核心规则书/主持人档案夹/敌对NPC.htm"
+          },
+          {
+            "title": "核心敌对NPC：属性·人",
+            "topic": "核心规则书/主持人档案夹/敌对NPC/属性-人.htm"
+          },
+          {
+            "title": "核心敌对NPC：属性·妖",
+            "topic": "核心规则书/主持人档案夹/敌对NPC/属性-妖.htm"
+          },
+          {
+            "title": "核心敌对NPC：属性·机",
+            "topic": "核心规则书/主持人档案夹/敌对NPC/属性-机.htm"
+          },
+          {
+            "title": "核心敌对NPC：属性·异",
+            "topic": "核心规则书/主持人档案夹/敌对NPC/属性-异.htm"
+          },
+          {
+            "title": "二扩敌对NPC：属性·人",
+            "topic": "规则扩展二扩/EnemyFolder/属性-人.htm"
+          },
+          {
+            "title": "二扩敌对NPC：属性·妖",
+            "topic": "规则扩展二扩/EnemyFolder/属性-妖.htm"
+          },
+          {
+            "title": "二扩敌对NPC：属性·机",
+            "topic": "规则扩展二扩/EnemyFolder/属性-机.htm"
+          },
+          {
+            "title": "二扩敌对NPC：属性·异",
+            "topic": "规则扩展二扩/EnemyFolder/属性-异.htm"
+          }
+        ]
+      },
+      {
+        "title": "负面状态与术语速查",
+        "topic": "速查/负面状态与术语速查.htm",
+        "children": [
+          {
+            "title": "TRPG与世界观用语",
+            "topic": "核心规则书/前言与阅读指南/前言.htm"
+          },
+          {
+            "title": "武器的能力与特殊效果",
+            "topic": "核心规则书/系统档案夹/武器的能力与特殊效果.htm"
+          },
+          {
+            "title": "核心负面状态与角色属性（CRB）",
+            "topic": "核心规则书/系统档案夹/负面状态与角色属性.htm"
+          },
+          {
+            "title": "新增状态与BS（EXP2）",
+            "topic": "规则扩展二扩/SystemFolder/新增的状态与BS.htm"
+          }
+        ]
+      },
+      {
+        "title": "神魔智街速查（SMZ）",
+        "topic": "速查/神魔智地点与服务速查.htm",
+        "children": [
+          {
+            "title": "D66 地点总表（31处）",
+            "topic": "区域设定神魔智/MapFolder/各地点的使用方法.htm"
+          },
+          {
+            "title": "购物与八大通用服务",
+            "topic": "区域设定神魔智/SystemFolder/购物.htm"
+          },
+          {
+            "title": "神魔智街年表",
+            "topic": "区域设定神魔智/LogFolder/神魔智街年表.htm"
+          }
+        ]
+      },
+      {
+        "title": "内容撰写模板",
+        "topic": "速查/内容撰写模板.htm"
+      }
+    ]
+  },
+  {
+    "title": "——核心规则——",
+    "topic": "分隔符.htm"
+  },
+  {
+    "title": "堕天特区核心规则书",
+    "topic": "核心规则书/封面与简介.htm",
+    "source": "核心规则书 v1.0.2",
+    "pdf_page": "1",
+    "children": [
+      {
+        "title": "前言与阅读指南",
+        "children": [
+          {
+            "title": "24世纪，堕落的熔炉",
+            "topic": "核心规则书/前言与阅读指南/24世纪堕落的熔炉.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "4"
+          },
+          {
+            "title": "阅读指南",
+            "topic": "核心规则书/前言与阅读指南/阅读指南.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "7"
+          },
+          {
+            "title": "前言与用语解释",
+            "topic": "核心规则书/前言与阅读指南/前言.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "8"
+          },
+          {
+            "title": "成人向跑团的心得",
+            "topic": "核心规则书/前言与阅读指南/成人向跑团的心得.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "10"
+          },
+          {
+            "title": "共识（NG与推荐声明）",
+            "topic": "核心规则书/前言与阅读指南/共识.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "12"
+          },
+          {
+            "title": "线上跑团指南",
+            "topic": "核心规则书/前言与阅读指南/线上跑团.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "14"
+          }
+        ]
+      },
+      {
+        "title": "追猎者档案夹",
+        "topic": "核心规则书/追猎者档案夹/概述.htm",
+        "source": "核心规则书 v1.0.2",
+        "pdf_page": "15",
+        "children": [
+          {
+            "title": "模板追猎者",
+            "topic": "核心规则书/追猎者档案夹/模板追猎者.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "18",
+            "statblock": true,
+            "children": [
+              {
+                "title": "01 穷命恶徒（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/01-穷命恶徒.htm"
+              },
+              {
+                "title": "02 取予有节（作战）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/02-取予有节.htm"
+              },
+              {
+                "title": "03 地狱狂狮（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/03-地狱狂狮.htm"
+              },
+              {
+                "title": "04 量化法则（万能）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/04-量化法则.htm"
+              },
+              {
+                "title": "05 谢幕清单（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/05-谢幕清单.htm"
+              },
+              {
+                "title": "06 湛蓝华彩（万能）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/06-湛蓝华彩.htm"
+              },
+              {
+                "title": "07 神哭鬼泣（后援）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/07-神哭鬼泣.htm"
+              },
+              {
+                "title": "08 圣难净土（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/08-圣难净土.htm"
+              },
+              {
+                "title": "09 浮生掠影（色情）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/09-浮生掠影.htm"
+              },
+              {
+                "title": "10 真红循环（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/10-真红循环.htm"
+              },
+              {
+                "title": "11 逐火飞蛾（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/11-逐火飞蛾.htm"
+              },
+              {
+                "title": "12 斯库拉（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/12-斯库拉.htm"
+              },
+              {
+                "title": "13 隔世荒主（嗜虐）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/13-隔世荒主.htm"
+              },
+              {
+                "title": "14 Z0（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/14-Z0.htm"
+              },
+              {
+                "title": "15 破天强袭（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/15-破天强袭.htm"
+              },
+              {
+                "title": "16 嗜血狂奔（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/16-嗜血狂奔.htm"
+              },
+              {
+                "title": "17 狐踪匿影（作战）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/17-狐踪匿影.htm"
+              },
+              {
+                "title": "18 捷格加廖夫（狙击）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/18-捷格加廖夫.htm"
+              },
+              {
+                "title": "19 置换反应（突袭）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/19-置换反应.htm"
+              },
+              {
+                "title": "20 跃动闪光（战斗）",
+                "topic": "核心规则书/追猎者档案夹/模板追猎者/20-跃动闪光.htm"
+              }
+            ]
+          },
+          {
+            "title": "参考资料①",
+            "topic": "核心规则书/追猎者档案夹/参考资料1.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "60"
+          }
+        ]
+      },
+      {
+        "title": "个人档案夹",
+        "topic": "核心规则书/个人档案夹/概述.htm",
+        "source": "核心规则书 v1.0.2",
+        "pdf_page": "61",
+        "children": [
+          {
+            "title": "制作追猎者",
+            "topic": "核心规则书/个人档案夹/制作追猎者.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "64"
+          },
+          {
+            "title": "出身（10项）",
+            "children": [
+              {
+                "title": "野路子 Irregular",
+                "topic": "核心规则书/个人档案夹/出身/野路子.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "76"
+              },
+              {
+                "title": "老江湖 Professional",
+                "topic": "核心规则书/个人档案夹/出身/老江湖.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "77"
+              },
+              {
+                "title": "古血统 Elder Blood",
+                "topic": "核心规则书/个人档案夹/出身/古血统.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "78"
+              },
+              {
+                "title": "换身灵 Changeling",
+                "topic": "核心规则书/个人档案夹/出身/换身灵.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "79"
+              },
+              {
+                "title": "永恒者 ELF",
+                "topic": "核心规则书/个人档案夹/出身/永恒者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "80"
+              },
+              {
+                "title": "人造人 Automata",
+                "topic": "核心规则书/个人档案夹/出身/人造人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "81"
+              },
+              {
+                "title": "魅魔 Succubus",
+                "topic": "核心规则书/个人档案夹/出身/魅魔.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "82"
+              },
+              {
+                "title": "吸血鬼 Vampire",
+                "topic": "核心规则书/个人档案夹/出身/吸血鬼.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "83"
+              },
+              {
+                "title": "神使者 Apostle",
+                "topic": "核心规则书/个人档案夹/出身/神使者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "84"
+              },
+              {
+                "title": "现人神 Avatar",
+                "topic": "核心规则书/个人档案夹/出身/现人神.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "85"
+              }
+            ]
+          },
+          {
+            "title": "职业（10项）",
+            "children": [
+              {
+                "title": "破局手 Fighter",
+                "topic": "核心规则书/个人档案夹/职业/破局手.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "86"
+              },
+              {
+                "title": "护卫者 Soldier",
+                "topic": "核心规则书/个人档案夹/职业/护卫者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "87"
+              },
+              {
+                "title": "神枪手 Gunner",
+                "topic": "核心规则书/个人档案夹/职业/神枪手.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "88"
+              },
+              {
+                "title": "暗杀者 Assassin",
+                "topic": "核心规则书/个人档案夹/职业/暗杀者.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "89"
+              },
+              {
+                "title": "魔术师 Magi",
+                "topic": "核心规则书/个人档案夹/职业/魔术师.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "90"
+              },
+              {
+                "title": "妖术师 Witch",
+                "topic": "核心规则书/个人档案夹/职业/妖术师.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "91"
+              },
+              {
+                "title": "调停人 Fixer",
+                "topic": "核心规则书/个人档案夹/职业/调停人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "92"
+              },
+              {
+                "title": "探秘人 Seeker",
+                "topic": "核心规则书/个人档案夹/职业/探秘人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "93"
+              },
+              {
+                "title": "风流客 Bitch",
+                "topic": "核心规则书/个人档案夹/职业/风流客.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "94"
+              },
+              {
+                "title": "洗脑师 Dominant",
+                "topic": "核心规则书/个人档案夹/职业/洗脑师.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "95"
+              }
+            ]
+          },
+          {
+            "title": "装备与武装",
+            "children": [
+              {
+                "title": "电子装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/电子装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "96"
+              },
+              {
+                "title": "魔术装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/魔术装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "97"
+              },
+              {
+                "title": "生化装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/生化装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "98"
+              },
+              {
+                "title": "纳米装备",
+                "topic": "核心规则书/个人档案夹/装备与武装/纳米装备.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "99"
+              },
+              {
+                "title": "道具",
+                "topic": "核心规则书/个人档案夹/装备与武装/道具.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "100"
+              },
+              {
+                "title": "利器",
+                "topic": "核心规则书/个人档案夹/装备与武装/利器.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "102"
+              },
+              {
+                "title": "格斗",
+                "topic": "核心规则书/个人档案夹/装备与武装/格斗.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "103"
+              },
+              {
+                "title": "手枪",
+                "topic": "核心规则书/个人档案夹/装备与武装/手枪.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "104"
+              },
+              {
+                "title": "突击步枪",
+                "topic": "核心规则书/个人档案夹/装备与武装/突击步枪.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "105"
+              },
+              {
+                "title": "狙击步枪",
+                "topic": "核心规则书/个人档案夹/装备与武装/狙击步枪.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "106"
+              },
+              {
+                "title": "法杖",
+                "topic": "核心规则书/个人档案夹/装备与武装/法杖.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "107"
+              },
+              {
+                "title": "祸鞭",
+                "topic": "核心规则书/个人档案夹/装备与武装/祸鞭.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "108"
+              },
+              {
+                "title": "诱惑",
+                "topic": "核心规则书/个人档案夹/装备与武装/诱惑.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "109"
+              },
+              {
+                "title": "圣物",
+                "topic": "核心规则书/个人档案夹/装备与武装/圣物.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "110"
+              },
+              {
+                "title": "强化服",
+                "topic": "核心规则书/个人档案夹/装备与武装/强化服.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "111"
+              }
+            ]
+          },
+          {
+            "title": "参考资料②",
+            "topic": "核心规则书/个人档案夹/参考资料2.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "112"
+          }
+        ]
+      },
+      {
+        "title": "系统档案夹",
+        "topic": "核心规则书/系统档案夹/概述.htm",
+        "source": "核心规则书 v1.0.2",
+        "pdf_page": "113",
+        "children": [
+          {
+            "title": "跑团流程",
+            "topic": "核心规则书/系统档案夹/跑团流程.htm"
+          },
+          {
+            "title": "判定（等级/业力/优势/重启）",
+            "topic": "核心规则书/系统档案夹/判定.htm"
+          },
+          {
+            "title": "恢复",
+            "topic": "核心规则书/系统档案夹/恢复.htm"
+          },
+          {
+            "title": "能力（赠礼/术法/仪式）",
+            "topic": "核心规则书/系统档案夹/能力.htm"
+          },
+          {
+            "title": "人脉与ERP规则",
+            "topic": "核心规则书/系统档案夹/人脉与ERP.htm"
+          },
+          {
+            "title": "工作的管理",
+            "topic": "核心规则书/系统档案夹/工作的管理.htm"
+          },
+          {
+            "title": "战斗规则",
+            "topic": "核心规则书/系统档案夹/战斗.htm"
+          },
+          {
+            "title": "武器的能力与特殊效果",
+            "topic": "核心规则书/系统档案夹/武器的能力与特殊效果.htm"
+          },
+          {
+            "title": "负面状态与角色属性",
+            "topic": "核心规则书/系统档案夹/负面状态与角色属性.htm"
+          },
+          {
+            "title": "成长",
+            "topic": "核心规则书/系统档案夹/成长.htm"
+          },
+          {
+            "title": "十大能力系别",
+            "children": [
+              {
+                "title": "俗世",
+                "topic": "核心规则书/系统档案夹/能力列表/俗世.htm"
+              },
+              {
+                "title": "斗争",
+                "topic": "核心规则书/系统档案夹/能力列表/斗争.htm"
+              },
+              {
+                "title": "枪艺",
+                "topic": "核心规则书/系统档案夹/能力列表/枪艺.htm"
+              },
+              {
+                "title": "死神",
+                "topic": "核心规则书/系统档案夹/能力列表/死神.htm"
+              },
+              {
+                "title": "幻惑",
+                "topic": "核心规则书/系统档案夹/能力列表/幻惑.htm"
+              },
+              {
+                "title": "淫魔",
+                "topic": "核心规则书/系统档案夹/能力列表/淫魔.htm"
+              },
+              {
+                "title": "咒术",
+                "topic": "核心规则书/系统档案夹/能力列表/咒术.htm"
+              },
+              {
+                "title": "暗黑",
+                "topic": "核心规则书/系统档案夹/能力列表/暗黑.htm"
+              },
+              {
+                "title": "祝福",
+                "topic": "核心规则书/系统档案夹/能力列表/祝福.htm"
+              },
+              {
+                "title": "混沌",
+                "topic": "核心规则书/系统档案夹/能力列表/混沌.htm"
+              }
+            ]
+          },
+          {
+            "title": "多PC跑团与无性行为可选规则",
+            "topic": "核心规则书/系统档案夹/可选规则.htm"
+          }
+        ]
+      },
+      {
+        "title": "地图档案夹",
+        "topic": "核心规则书/地图档案夹/概述.htm",
+        "source": "核心规则书 v1.0.2",
+        "pdf_page": "141",
+        "children": [
+          {
+            "title": "历史与建立",
+            "children": [
+              {
+                "title": "这个世界的一切因何而起",
+                "topic": "核心规则书/地图档案夹/世界起源.htm"
+              },
+              {
+                "title": "大变革",
+                "topic": "核心规则书/地图档案夹/大变革.htm"
+              },
+              {
+                "title": "堕天特区的建立",
+                "topic": "核心规则书/地图档案夹/堕天特区的建立.htm"
+              },
+              {
+                "title": "堕天特区的构造",
+                "topic": "核心规则书/地图档案夹/堕天特区的构造.htm"
+              }
+            ]
+          },
+          {
+            "title": "堕天特区六大城区与异界",
+            "children": [
+              {
+                "title": "乐园区",
+                "topic": "核心规则书/地图档案夹/城区/乐园区.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "150"
+              },
+              {
+                "title": "住宅区",
+                "topic": "核心规则书/地图档案夹/城区/住宅区.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "151"
+              },
+              {
+                "title": "港湾区",
+                "topic": "核心规则书/地图档案夹/城区/港湾区.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "152"
+              },
+              {
+                "title": "外壁区",
+                "topic": "核心规则书/地图档案夹/城区/外壁区.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "153"
+              },
+              {
+                "title": "宵暗区",
+                "topic": "核心规则书/地图档案夹/城区/宵暗区.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "154"
+              },
+              {
+                "title": "迷宫区",
+                "topic": "核心规则书/地图档案夹/城区/迷宫区.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "155"
+              },
+              {
+                "title": "异界",
+                "topic": "核心规则书/地图档案夹/城区/异界.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "156"
+              }
+            ]
+          },
+          {
+            "title": "社会与住民",
+            "children": [
+              {
+                "title": "24世纪的社会",
+                "topic": "核心规则书/地图档案夹/24世纪的社会.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "158"
+              },
+              {
+                "title": "近未来的性描写",
+                "topic": "核心规则书/地图档案夹/近未来的性描写.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "161"
+              },
+              {
+                "title": "新的居民",
+                "topic": "核心规则书/地图档案夹/新的居民.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "164"
+              },
+              {
+                "title": "大妖",
+                "topic": "核心规则书/地图档案夹/大妖.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "168"
+              }
+            ]
+          },
+          {
+            "title": "堕天特区的组织",
+            "topic": "核心规则书/地图档案夹/组织/概述.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "169",
+            "children": [
+              {
+                "title": "怡丽丝尔集团",
+                "topic": "核心规则书/地图档案夹/组织/怡丽丝尔集团.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "170"
+              },
+              {
+                "title": "姐妹会警备保障",
+                "topic": "核心规则书/地图档案夹/组织/姐妹会警备保障.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "171"
+              },
+              {
+                "title": "八重家",
+                "topic": "核心规则书/地图档案夹/组织/八重家.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "172"
+              },
+              {
+                "title": "刘家",
+                "topic": "核心规则书/地图档案夹/组织/刘家.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "173"
+              },
+              {
+                "title": "伊什塔尔神殿",
+                "topic": "核心规则书/地图档案夹/组织/伊什塔尔神殿.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "174"
+              },
+              {
+                "title": "妖辻酒吧",
+                "topic": "核心规则书/地图档案夹/组织/妖辻酒吧.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "175"
+              },
+              {
+                "title": "法芙娜",
+                "topic": "核心规则书/地图档案夹/组织/法芙娜.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "176"
+              },
+              {
+                "title": "Nobullshit",
+                "topic": "核心规则书/地图档案夹/组织/Nobullshit.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "177"
+              },
+              {
+                "title": "地下技术人员",
+                "topic": "核心规则书/地图档案夹/组织/地下技术人员.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "178"
+              },
+              {
+                "title": "武器商人",
+                "topic": "核心规则书/地图档案夹/组织/武器商人.htm",
+                "source": "核心规则书 v1.0.2",
+                "pdf_page": "179"
+              }
+            ]
+          },
+          {
+            "title": "堕天特区的传说",
+            "topic": "核心规则书/地图档案夹/堕天特区的传说.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "180"
+          }
+        ]
+      },
+      {
+        "title": "主持人档案夹",
+        "topic": "核心规则书/主持人档案夹/概述.htm",
+        "source": "核心规则书 v1.0.2",
+        "pdf_page": "181",
+        "children": [
+          {
+            "title": "GM指南",
+            "topic": "核心规则书/主持人档案夹/GM指南.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "184"
+          },
+          {
+            "title": "剧本编写：NPC的设计",
+            "topic": "核心规则书/主持人档案夹/NPC的设计.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "185"
+          },
+          {
+            "title": "剧本编写：活跃的场景",
+            "topic": "核心规则书/主持人档案夹/活跃的场景.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "186"
+          },
+          {
+            "title": "剧本编写：委托",
+            "topic": "核心规则书/主持人档案夹/委托.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "187"
+          },
+          {
+            "title": "剧本编写：遭遇",
+            "topic": "核心规则书/主持人档案夹/遭遇.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "188"
+          },
+          {
+            "title": "剧本编写：战斗",
+            "topic": "核心规则书/主持人档案夹/战斗.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "190"
+          },
+          {
+            "title": "剧本编写：敌对NPC",
+            "topic": "核心规则书/主持人档案夹/敌对NPC.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "191",
+            "statblock": true,
+            "children": [
+              {
+                "title": "属性：人（核心）",
+                "topic": "核心规则书/主持人档案夹/敌对NPC/属性-人.htm"
+              },
+              {
+                "title": "属性：妖（核心）",
+                "topic": "核心规则书/主持人档案夹/敌对NPC/属性-妖.htm"
+              },
+              {
+                "title": "属性：机（核心）",
+                "topic": "核心规则书/主持人档案夹/敌对NPC/属性-机.htm"
+              },
+              {
+                "title": "属性：异（核心）",
+                "topic": "核心规则书/主持人档案夹/敌对NPC/属性-异.htm"
+              }
+            ]
+          },
+          {
+            "title": "补充的GM指南",
+            "topic": "核心规则书/主持人档案夹/补充的GM指南.htm",
+            "source": "核心规则书 v1.0.2",
+            "pdf_page": "206"
+          }
+        ]
+      },
+      {
+        "title": "机密档案夹（范例剧本）",
+        "topic": "核心规则书/机密档案夹/概述.htm",
+        "source": "核心规则书 v1.0.2",
+        "pdf_page": "207",
+        "children": [
+          {
+            "title": "剧本阅读指南",
+            "topic": "核心规则书/机密档案夹/剧本阅读指南.htm"
+          },
+          {
+            "title": "剧本：HUNTING GAME",
+            "topic": "核心规则书/机密档案夹/HUNTING_GAME.htm"
+          },
+          {
+            "title": "剧本：DEAD GAME（僵尸大楼篇）",
+            "topic": "核心规则书/机密档案夹/DEAD_GAME_僵尸大楼.htm"
+          },
+          {
+            "title": "剧本：DEAD GAME（暗杀委托篇）",
+            "topic": "核心规则书/机密档案夹/DEAD_GAME_暗杀委托.htm"
+          },
+          {
+            "title": "官方空白角色卡（正/反面）",
+            "topic": "核心规则书/机密档案夹/空白角色卡.htm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "——规则扩展——",
+    "topic": "分隔符.htm"
+  },
+  {
+    "title": "规则扩展：二扩",
+    "topic": "规则扩展二扩/介绍.htm",
+    "source": "规则扩展：二扩 v1.0",
+    "pdf_page": "2",
+    "children": [
+      {
+        "title": "System Folder（追加系统）",
+        "topic": "规则扩展二扩/SystemFolder/关于追加资料.htm",
+        "source": "规则扩展：二扩 v1.0",
+        "pdf_page": "4",
+        "children": [
+          {
+            "title": "新增的武器能力",
+            "topic": "规则扩展二扩/SystemFolder/新增的武器能力.htm"
+          },
+          {
+            "title": "新增的状态与BS",
+            "topic": "规则扩展二扩/SystemFolder/新增的状态与BS.htm"
+          },
+          {
+            "title": "建立弱小的猎人与新概念数据系统",
+            "topic": "规则扩展二扩/SystemFolder/弱小猎人与新概念系统.htm"
+          },
+          {
+            "title": "武器的变体与准备购入",
+            "topic": "规则扩展二扩/SystemFolder/武器的变体与购入.htm"
+          },
+          {
+            "title": "隶属于某一组织",
+            "topic": "规则扩展二扩/SystemFolder/隶属于某一组织.htm"
+          },
+          {
+            "title": "物件破坏",
+            "topic": "规则扩展二扩/SystemFolder/物件破坏.htm"
+          },
+          {
+            "title": "使友方NPC参与战斗",
+            "topic": "规则扩展二扩/SystemFolder/使友方NPC参与战斗.htm"
+          },
+          {
+            "title": "补述：细项规则",
+            "topic": "规则扩展二扩/SystemFolder/细项规则.htm"
+          }
+        ]
+      },
+      {
+        "title": "Hunter's Folder（追加职业与出身）",
+        "children": [
+          {
+            "title": "素人",
+            "topic": "规则扩展二扩/HunterFolder/素人.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "15"
+          },
+          {
+            "title": "人造人（二扩）",
+            "topic": "规则扩展二扩/HunterFolder/人造人.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "17"
+          },
+          {
+            "title": "修格斯",
+            "topic": "规则扩展二扩/HunterFolder/修格斯.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "19"
+          },
+          {
+            "title": "海栖",
+            "topic": "规则扩展二扩/HunterFolder/海栖.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "21"
+          },
+          {
+            "title": "传令官",
+            "topic": "规则扩展二扩/HunterFolder/传令官.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "23"
+          },
+          {
+            "title": "哥布林之子",
+            "topic": "规则扩展二扩/HunterFolder/哥布林之子.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "25"
+          },
+          {
+            "title": "鬼嗣",
+            "topic": "规则扩展二扩/HunterFolder/鬼嗣.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "27"
+          },
+          {
+            "title": "偶像",
+            "topic": "规则扩展二扩/HunterFolder/偶像.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "29"
+          },
+          {
+            "title": "从仆",
+            "topic": "规则扩展二扩/HunterFolder/从仆.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "31"
+          },
+          {
+            "title": "骑士",
+            "topic": "规则扩展二扩/HunterFolder/骑士.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "33"
+          },
+          {
+            "title": "驭手",
+            "topic": "规则扩展二扩/HunterFolder/驭手.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "35"
+          },
+          {
+            "title": "技师",
+            "topic": "规则扩展二扩/HunterFolder/技师.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "37"
+          },
+          {
+            "title": "唤兽",
+            "topic": "规则扩展二扩/HunterFolder/唤兽.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "39"
+          },
+          {
+            "title": "追加妖精表",
+            "topic": "规则扩展二扩/HunterFolder/追加妖精表.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "41"
+          }
+        ]
+      },
+      {
+        "title": "Tactics Folder（战术装备与载具）",
+        "children": [
+          {
+            "title": "赛博改造物",
+            "topic": "规则扩展二扩/TacticsFolder/赛博改造物.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "43"
+          },
+          {
+            "title": "法术改造物",
+            "topic": "规则扩展二扩/TacticsFolder/法术改造物.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "44"
+          },
+          {
+            "title": "生体改造物",
+            "topic": "规则扩展二扩/TacticsFolder/生体改造物.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "45"
+          },
+          {
+            "title": "纳米改造物",
+            "topic": "规则扩展二扩/TacticsFolder/纳米改造物.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "46"
+          },
+          {
+            "title": "道具（二扩）",
+            "topic": "规则扩展二扩/TacticsFolder/道具.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "47"
+          },
+          {
+            "title": "弓",
+            "topic": "规则扩展二扩/TacticsFolder/弓.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "49"
+          },
+          {
+            "title": "战友",
+            "topic": "规则扩展二扩/TacticsFolder/战友.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "51"
+          },
+          {
+            "title": "载具",
+            "topic": "规则扩展二扩/TacticsFolder/载具.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "53"
+          },
+          {
+            "title": "刀剑",
+            "topic": "规则扩展二扩/TacticsFolder/刀剑.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "55"
+          },
+          {
+            "title": "武术",
+            "topic": "规则扩展二扩/TacticsFolder/武术.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "56"
+          },
+          {
+            "title": "手枪（二扩）",
+            "topic": "规则扩展二扩/TacticsFolder/手枪.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "57"
+          },
+          {
+            "title": "突击步枪（二扩）",
+            "topic": "规则扩展二扩/TacticsFolder/突击步枪.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "58"
+          },
+          {
+            "title": "狙击步枪（二扩）",
+            "topic": "规则扩展二扩/TacticsFolder/狙击步枪.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "59"
+          },
+          {
+            "title": "法杖（二扩）",
+            "topic": "规则扩展二扩/TacticsFolder/法杖.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "60"
+          },
+          {
+            "title": "咒鞭",
+            "topic": "规则扩展二扩/TacticsFolder/咒鞭.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "61"
+          },
+          {
+            "title": "诱惑（二扩）",
+            "topic": "规则扩展二扩/TacticsFolder/诱惑.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "62"
+          },
+          {
+            "title": "遗物",
+            "topic": "规则扩展二扩/TacticsFolder/遗物.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "63"
+          },
+          {
+            "title": "装甲服",
+            "topic": "规则扩展二扩/TacticsFolder/装甲服.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "64"
+          },
+          {
+            "title": "NPC改装",
+            "topic": "规则扩展二扩/TacticsFolder/NPC改装.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "65"
+          },
+          {
+            "title": "特制弹药",
+            "topic": "规则扩展二扩/TacticsFolder/特制弹药.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "67"
+          },
+          {
+            "title": "追加神祇表",
+            "topic": "规则扩展二扩/TacticsFolder/追加神祇表.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "69"
+          }
+        ]
+      },
+      {
+        "title": "Expansion Folder（追加能力与变更）",
+        "children": [
+          {
+            "title": "泛用（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/泛用.htm"
+          },
+          {
+            "title": "技术（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/技术.htm"
+          },
+          {
+            "title": "野兽（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/野兽.htm"
+          },
+          {
+            "title": "俗世（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/俗世.htm"
+          },
+          {
+            "title": "斗争（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/斗争.htm"
+          },
+          {
+            "title": "铳剧（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/铳剧.htm"
+          },
+          {
+            "title": "死神（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/死神.htm"
+          },
+          {
+            "title": "幻惑（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/幻惑.htm"
+          },
+          {
+            "title": "淫魔（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/淫魔.htm"
+          },
+          {
+            "title": "咒术（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/咒术.htm"
+          },
+          {
+            "title": "暗黑（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/暗黑.htm"
+          },
+          {
+            "title": "祝福（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/祝福.htm"
+          },
+          {
+            "title": "混沌（二扩）",
+            "topic": "规则扩展二扩/ExpansionFolder/混沌.htm"
+          },
+          {
+            "title": "既存数据的变更方案",
+            "topic": "规则扩展二扩/ExpansionFolder/既存数据的变更方案.htm"
+          },
+          {
+            "title": "地形的影响",
+            "topic": "规则扩展二扩/ExpansionFolder/地形的影响.htm"
+          }
+        ]
+      },
+      {
+        "title": "Enemy Folder（新增敌对NPC）",
+        "topic": "规则扩展二扩/EnemyFolder/概述.htm",
+        "source": "规则扩展：二扩 v1.0",
+        "pdf_page": "82",
+        "children": [
+          {
+            "title": "属性：人",
+            "topic": "规则扩展二扩/EnemyFolder/属性-人.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "86",
+            "statblock": true
+          },
+          {
+            "title": "属性：妖",
+            "topic": "规则扩展二扩/EnemyFolder/属性-妖.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "89",
+            "statblock": true
+          },
+          {
+            "title": "属性：机",
+            "topic": "规则扩展二扩/EnemyFolder/属性-机.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "92",
+            "statblock": true
+          },
+          {
+            "title": "属性：异",
+            "topic": "规则扩展二扩/EnemyFolder/属性-异.htm",
+            "source": "规则扩展：二扩 v1.0",
+            "pdf_page": "93",
+            "statblock": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "——区域设定——",
+    "topic": "分隔符.htm"
+  },
+  {
+    "title": "区域设定：神魔智街",
+    "topic": "区域设定神魔智/概述.htm",
+    "source": "区域设定：神魔智街 v2.1",
+    "pdf_page": "3",
+    "children": [
+      {
+        "title": "System Folder（漫游与恋爱规则）",
+        "children": [
+          {
+            "title": "漫游情节",
+            "topic": "区域设定神魔智/SystemFolder/漫游情节.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "5"
+          },
+          {
+            "title": "购物",
+            "topic": "区域设定神魔智/SystemFolder/购物.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "7"
+          },
+          {
+            "title": "漫游中的遭遇",
+            "topic": "区域设定神魔智/SystemFolder/漫游中的遭遇.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "11"
+          },
+          {
+            "title": "恋爱情节",
+            "topic": "区域设定神魔智/SystemFolder/恋爱情节.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "15"
+          },
+          {
+            "title": "可选规则",
+            "topic": "区域设定神魔智/SystemFolder/可选规则.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "17"
+          }
+        ]
+      },
+      {
+        "title": "Log Folder（街道志与年表）",
+        "children": [
+          {
+            "title": "名为神魔智之街",
+            "topic": "区域设定神魔智/LogFolder/名为神魔智之街.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "19"
+          },
+          {
+            "title": "不可忽视的诸势力",
+            "topic": "区域设定神魔智/LogFolder/不可忽视的诸势力.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "21"
+          },
+          {
+            "title": "历史概要",
+            "topic": "区域设定神魔智/LogFolder/历史概要.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "22"
+          },
+          {
+            "title": "神魔智街年表",
+            "topic": "区域设定神魔智/LogFolder/神魔智街年表.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "23"
+          },
+          {
+            "title": "可选规则：街道的更深处",
+            "topic": "区域设定神魔智/LogFolder/街道的更深处.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "27"
+          }
+        ]
+      },
+      {
+        "title": "Map Folder（11–66 区域地点志）",
+        "topic": "区域设定神魔智/MapFolder/各地点的使用方法.htm",
+        "source": "区域设定：神魔智街 v2.1",
+        "pdf_page": "29",
+        "children": [
+          {
+            "title": "11：垃圾场",
+            "topic": "区域设定神魔智/MapFolder/11-垃圾场.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "31"
+          },
+          {
+            "title": "12：末日要塞",
+            "topic": "区域设定神魔智/MapFolder/12-末日要塞.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "33"
+          },
+          {
+            "title": "13-15：暗巷",
+            "topic": "区域设定神魔智/MapFolder/13-15-暗巷.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "35"
+          },
+          {
+            "title": "16：生体粒子研究所",
+            "topic": "区域设定神魔智/MapFolder/16-生体粒子研究所.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "39"
+          },
+          {
+            "title": "21：猪坑",
+            "topic": "区域设定神魔智/MapFolder/21-猪坑.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "43"
+          },
+          {
+            "title": "22：奴隶广场",
+            "topic": "区域设定神魔智/MapFolder/22-奴隶广场.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "45"
+          },
+          {
+            "title": "23：杜鹃救济院",
+            "topic": "区域设定神魔智/MapFolder/23-杜鹃救济院.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "47"
+          },
+          {
+            "title": "24：巨鲨金融",
+            "topic": "区域设定神魔智/MapFolder/24-巨鲨金融.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "49"
+          },
+          {
+            "title": "25：对魔团据点",
+            "topic": "区域设定神魔智/MapFolder/25-对魔团据点.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "51"
+          },
+          {
+            "title": "26：梵提寺",
+            "topic": "区域设定神魔智/MapFolder/26-梵提寺.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "53"
+          },
+          {
+            "title": "31：堕天城",
+            "topic": "区域设定神魔智/MapFolder/31-堕天城.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "55"
+          },
+          {
+            "title": "32：HENTAI通り",
+            "topic": "区域设定神魔智/MapFolder/32-HENTAI通り.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "57"
+          },
+          {
+            "title": "33：娼都",
+            "topic": "区域设定神魔智/MapFolder/33-娼都.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "61"
+          },
+          {
+            "title": "34：炼狱斗技场",
+            "topic": "区域设定神魔智/MapFolder/34-炼狱斗技场.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "63"
+          },
+          {
+            "title": "35：失乐园大厅",
+            "topic": "区域设定神魔智/MapFolder/35-失乐园大厅.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "67"
+          },
+          {
+            "title": "36：伊什塔尔神殿",
+            "topic": "区域设定神魔智/MapFolder/36-伊什塔尔神殿.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "69"
+          },
+          {
+            "title": "41：断头巷",
+            "topic": "区域设定神魔智/MapFolder/41-断头巷.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "71"
+          },
+          {
+            "title": "42-45：神魔智街",
+            "topic": "区域设定神魔智/MapFolder/42-45-神魔智街.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "75"
+          },
+          {
+            "title": "46：神魔智学院",
+            "topic": "区域设定神魔智/MapFolder/46-神魔智学院.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "79"
+          },
+          {
+            "title": "51：极乐堂",
+            "topic": "区域设定神魔智/MapFolder/51-极乐堂.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "81"
+          },
+          {
+            "title": "52：古式Archive",
+            "topic": "区域设定神魔智/MapFolder/52-古式Archive.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "83"
+          },
+          {
+            "title": "53：克罗塞尔大浴场",
+            "topic": "区域设定神魔智/MapFolder/53-克罗塞尔大浴场.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "85"
+          },
+          {
+            "title": "54：大江山酒窖",
+            "topic": "区域设定神魔智/MapFolder/54-大江山酒窖.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "89"
+          },
+          {
+            "title": "55：间宫旅舍",
+            "topic": "区域设定神魔智/MapFolder/55-间宫旅舍.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "91"
+          },
+          {
+            "title": "56：莎菲尔纪念公园",
+            "topic": "区域设定神魔智/MapFolder/56-莎菲尔纪念公园.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "93"
+          },
+          {
+            "title": "61：Blue Keep基地",
+            "topic": "区域设定神魔智/MapFolder/61-Blue Keep基地.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "95"
+          },
+          {
+            "title": "62：黑棺馆",
+            "topic": "区域设定神魔智/MapFolder/62-黑棺馆.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "97"
+          },
+          {
+            "title": "63：P.T.House",
+            "topic": "区域设定神魔智/MapFolder/63-P.T.House.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "99"
+          },
+          {
+            "title": "64：Nobullshit",
+            "topic": "区域设定神魔智/MapFolder/64-Nobullshit.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "101"
+          },
+          {
+            "title": "65：咒文巷",
+            "topic": "区域设定神魔智/MapFolder/65-咒文巷.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "103"
+          },
+          {
+            "title": "66：哥布林集市",
+            "topic": "区域设定神魔智/MapFolder/66-哥布林集市.htm",
+            "source": "区域设定：神魔智街 v2.1",
+            "pdf_page": "107"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "——房规与合作内容——",
+    "topic": "分隔符.htm"
+  },
+  {
+    "title": "社区房规与扩展",
+    "topic": "合作与房规/概述.htm",
+    "children": [
+      {
+        "title": "自定义职业与出身模板",
+        "topic": "合作与房规/自定义职业模板.htm"
+      },
+      {
+        "title": "自定义装备与能力模板",
+        "topic": "合作与房规/自定义装备与能力模板.htm"
+      }
+    ]
+  },
+  {
+    "title": "——其余杂项——",
+    "topic": "分隔符.htm"
+  },
+  {
+    "title": "模组与剧本",
+    "topic": "其他/模组/概述.htm",
+    "children": [
+      {
+        "title": "官方范例剧本（核心收录）",
+        "children": [
+          {
+            "title": "HUNTING GAME",
+            "topic": "核心规则书/机密档案夹/HUNTING_GAME.htm"
+          },
+          {
+            "title": "DEAD GAME（僵尸大楼篇）",
+            "topic": "核心规则书/机密档案夹/DEAD_GAME_僵尸大楼.htm"
+          },
+          {
+            "title": "DEAD GAME（暗杀委托篇）",
+            "topic": "核心规则书/机密档案夹/DEAD_GAME_暗杀委托.htm"
+          }
+        ]
+      },
+      {
+        "title": "自创模组存放区",
+        "topic": "其他/模组/自创模组说明.htm"
+      }
+    ]
+  },
+  {
+    "title": "自动卡与电子资料",
+    "topic": "其他/自动卡与电子资料.htm"
+  },
+  {
+    "title": "更新日志",
+    "topic": "更新日志.html"
+  },
+  {
+    "title": "鸣谢列表",
+    "topic": "鸣谢列表.htm"
+  }
+]
