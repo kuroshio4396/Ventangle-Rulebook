@@ -1,0 +1,328 @@
+/* Classic Blue-White R18 Adult Age-Verification Gate */
+html.vt-age-locked,
+html.vt-age-locked body {
+  overflow: hidden !important;
+  height: 100% !important;
+}
+
+html.vt-age-locked body > *:not(#vtAgeGateOverlay) {
+  visibility: hidden !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+#vtAgeGateOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background: radial-gradient(circle at top, #e7f2fc 0%, #d4e6f7 55%, #c5dcf3 100%);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: #162436;
+  overflow-y: auto;
+}
+
+#vtAgeGateOverlay * {
+  box-sizing: border-box;
+}
+
+.vt-age-card {
+  width: 100%;
+  max-width: 560px;
+  background: #ffffff;
+  border: 1px solid #b5d2ee;
+  border-top: 5px solid #1d5fa7;
+  border-radius: 12px;
+  box-shadow: 0 18px 48px rgba(21, 58, 102, 0.18);
+  padding: 26px 28px 24px;
+  line-height: 1.65;
+}
+
+.vt-age-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.vt-age-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #1d5fa7;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.vt-age-titles {
+  min-width: 0;
+}
+
+.vt-age-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  color: #133c6e;
+  line-height: 1.3;
+}
+
+.vt-age-subtitle {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: #4f6b8a;
+}
+
+.vt-age-lead {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: #1f334a;
+}
+
+.vt-age-notice {
+  margin: 0 0 16px;
+  padding: 12px 15px;
+  border: 1px solid #c6ddf3;
+  border-left: 4px solid #1d5fa7;
+  border-radius: 8px;
+  background: #f3f8fd;
+  font-size: 13px;
+  color: #243b55;
+}
+
+.vt-age-notice-title {
+  margin: 0 0 6px;
+  font-weight: 700;
+  color: #1b4d89;
+  font-size: 13.5px;
+}
+
+.vt-age-notice ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.vt-age-notice li {
+  margin: 3px 0;
+}
+
+.vt-age-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 13px;
+  margin-bottom: 10px;
+  border: 1px solid #c6ddf3;
+  border-radius: 8px;
+  background: #f9fbfe;
+  cursor: pointer;
+  font-size: 13.5px;
+  color: #152b44;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.vt-age-check:hover {
+  border-color: #1d5fa7;
+  background: #eef5fc;
+}
+
+.vt-age-check.is-error {
+  border-color: #c93b3b;
+  background: #fff5f5;
+}
+
+.vt-age-check input[type="checkbox"] {
+  margin-top: 3px;
+  width: 16px;
+  height: 16px;
+  accent-color: #1d5fa7;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.vt-age-error {
+  min-height: 20px;
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: #c22e2e;
+}
+
+.vt-age-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.vt-age-btn {
+  appearance: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.vt-age-btn-primary {
+  background: #1d5fa7;
+  border: 1px solid #1d5fa7;
+  color: #ffffff;
+}
+
+.vt-age-btn-primary:hover {
+  background: #174d8a;
+  border-color: #174d8a;
+}
+
+.vt-age-btn-secondary {
+  background: #ffffff;
+  border: 1px solid #b5cbe0;
+  color: #344d69;
+}
+
+.vt-age-btn-secondary:hover {
+  background: #f0f5fa;
+  border-color: #88accf;
+  color: #162a40;
+}
+
+.vt-age-declined {
+  text-align: center;
+  padding: 8px 4px 4px;
+}
+
+.vt-age-declined h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #1b4d89;
+}
+
+.vt-age-declined p {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: #344d69;
+}
+
+/* Dark theme adaptation */
+html[data-resolved-theme="dark"] #vtAgeGateOverlay,
+html[data-webhelp-theme="dark"] #vtAgeGateOverlay {
+  background: radial-gradient(circle at top, #132236 0%, #0d1726 60%, #09111d 100%);
+  color: #dce8f6;
+}
+
+html[data-resolved-theme="dark"] .vt-age-card,
+html[data-webhelp-theme="dark"] .vt-age-card {
+  background: #142235;
+  border-color: #29466a;
+  border-top-color: #5fa0f5;
+  box-shadow: 0 20px 56px rgba(0, 0, 0, 0.55);
+}
+
+html[data-resolved-theme="dark"] .vt-age-badge,
+html[data-webhelp-theme="dark"] .vt-age-badge {
+  background: #3d7fd4;
+}
+
+html[data-resolved-theme="dark"] .vt-age-title,
+html[data-webhelp-theme="dark"] .vt-age-title,
+html[data-resolved-theme="dark"] .vt-age-declined h3,
+html[data-webhelp-theme="dark"] .vt-age-declined h3 {
+  color: #e6f0fc;
+}
+
+html[data-resolved-theme="dark"] .vt-age-subtitle,
+html[data-webhelp-theme="dark"] .vt-age-subtitle {
+  color: #93b0d1;
+}
+
+html[data-resolved-theme="dark"] .vt-age-lead,
+html[data-webhelp-theme="dark"] .vt-age-lead,
+html[data-resolved-theme="dark"] .vt-age-declined p,
+html[data-webhelp-theme="dark"] .vt-age-declined p {
+  color: #cbdbee;
+}
+
+html[data-resolved-theme="dark"] .vt-age-notice,
+html[data-webhelp-theme="dark"] .vt-age-notice {
+  background: #0f1b2c;
+  border-color: #274366;
+  border-left-color: #5fa0f5;
+  color: #c5d7ec;
+}
+
+html[data-resolved-theme="dark"] .vt-age-notice-title,
+html[data-webhelp-theme="dark"] .vt-age-notice-title {
+  color: #8cc2ff;
+}
+
+html[data-resolved-theme="dark"] .vt-age-check,
+html[data-webhelp-theme="dark"] .vt-age-check {
+  background: #101d30;
+  border-color: #29466a;
+  color: #dce8f6;
+}
+
+html[data-resolved-theme="dark"] .vt-age-check:hover,
+html[data-webhelp-theme="dark"] .vt-age-check:hover {
+  border-color: #5fa0f5;
+  background: #172a43;
+}
+
+html[data-resolved-theme="dark"] .vt-age-check.is-error,
+html[data-webhelp-theme="dark"] .vt-age-check.is-error {
+  border-color: #e06c6c;
+  background: #2b171b;
+}
+
+html[data-resolved-theme="dark"] .vt-age-error,
+html[data-webhelp-theme="dark"] .vt-age-error {
+  color: #ff9191;
+}
+
+html[data-resolved-theme="dark"] .vt-age-btn-primary,
+html[data-webhelp-theme="dark"] .vt-age-btn-primary {
+  background: #3d7fd4;
+  border-color: #3d7fd4;
+}
+
+html[data-resolved-theme="dark"] .vt-age-btn-primary:hover,
+html[data-webhelp-theme="dark"] .vt-age-btn-primary:hover {
+  background: #5393e6;
+  border-color: #5393e6;
+}
+
+html[data-resolved-theme="dark"] .vt-age-btn-secondary,
+html[data-webhelp-theme="dark"] .vt-age-btn-secondary {
+  background: #18283e;
+  border-color: #34547b;
+  color: #c8daf0;
+}
+
+html[data-resolved-theme="dark"] .vt-age-btn-secondary:hover,
+html[data-webhelp-theme="dark"] .vt-age-btn-secondary:hover {
+  background: #203452;
+  color: #ffffff;
+}
+
+@media (max-width: 520px) {
+  .vt-age-card {
+    padding: 20px 18px 18px;
+  }
+  .vt-age-actions {
+    flex-direction: column-reverse;
+  }
+  .vt-age-btn {
+    width: 100%;
+  }
+}
