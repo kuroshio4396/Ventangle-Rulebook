@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>全文搜索 - 堕天特区Ventangle规则书</title>
+<script src="assets/webhelp-prepaint.js" data-webhelp-kind="search"></script>
+<link rel="stylesheet" href="assets/webhelp-nav.css">
+<style>
+  :root {
+    --search-bg: #f3f7fc;
+    --search-surface: #ffffff;
+    --search-muted-surface: #f4f8fd;
+    --search-text: #242629;
+    --search-muted: #666a70;
+    --search-border: #d2e1f0;
+    --search-accent: #1d5fa7;
+    --search-accent-hover: #154882;
+    --search-accent-soft: #dbeff9;
+  }
+  :root[data-search-theme="dark"],
+  :root[data-webhelp-theme="dark"] {
+    --search-bg: #111315;
+    --search-surface: #17191c;
+    --search-muted-surface: #1e2125;
+    --search-text: #e7e9ec;
+    --search-muted: #a8adb4;
+    --search-border: #34383e;
+    --search-accent: #64a4f6;
+    --search-accent-hover: #83b8fa;
+    --search-accent-soft: #1b314d;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: var(--search-bg);
+    color: var(--search-text);
+    font-size: var(--webhelp-ui-font-size, 14px);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .search-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: var(--search-surface);
+  }
+  .search-header {
+    padding: 12px;
+    border-bottom: 1px solid var(--search-border);
+    background: var(--search-surface);
+  }
+  .search-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: var(--search-text);
+  }
+  .search-input-row {
+    display: flex;
+    gap: 6px;
+  }
+  .search-input {
+    flex: 1;
+    min-width: 0;
+    padding: 7px 10px;
+    border: 1px solid var(--search-border);
+    border-radius: 6px;
+    background: var(--search-muted-surface);
+    color: var(--search-text);
+    font: inherit;
+  }
+  .search-input:focus {
+    outline: 2px solid var(--search-accent);
+    outline-offset: -1px;
+  }
+  .search-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+    align-items: center;
+  }
+  .search-select {
+    flex: 1;
+    min-width: 110px;
+    padding: 5px 8px;
+    border: 1px solid var(--search-border);
+    border-radius: 6px;
+    background: var(--search-muted-surface);
+    color: var(--search-text);
+    font-size: 12.5px;
+  }
+  .btn {
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: var(--search-accent);
+    color: #fff;
+  }
+  .btn-primary:hover { background: var(--search-accent-hover); }
+  .btn-secondary {
+    background: var(--search-muted-surface);
+    color: var(--search-text);
+    border-color: var(--search-border);
+  }
+  .btn-secondary:hover {
+    border-color: var(--search-accent);
+    color: var(--search-accent);
+  }
+  .search-help {
+    margin-top: 6px;
+    font-size: 11.5px;
+    color: var(--search-muted);
+    line-height: 1.45;
+  }
+  .search-status {
+    padding: 7px 12px;
+    font-size: 12px;
+    color: var(--search-muted);
+    background: var(--search-muted-surface);
+    border-bottom: 1px solid var(--search-border);
+  }
+  .result-list {
+    list-style: none;
+    margin: 0;
+    padding: 6px;
+    overflow-y: auto;
+    flex: 1;
+  }
+  .result-item {
+    padding: 9px 10px;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    border-left: 3px solid transparent;
+    cursor: pointer;
+    transition: background 0.12s ease;
+  }
+  .result-item:hover {
+    background: var(--search-muted-surface);
+  }
+  .result-item.selected {
+    background: var(--search-accent-soft);
+    border-left-color: var(--search-accent);
+  }
+  .result-title {
+    font-weight: 600;
+    color: var(--search-text);
+    margin-bottom: 2px;
+    word-break: break-word;
+  }
+  .result-path {
+    font-size: 11.5px;
+    color: var(--search-muted);
+    margin-bottom: 4px;
+    word-break: break-all;
+  }
+  .result-snippet {
+    font-size: 12px;
+    color: var(--search-muted);
+    line-height: 1.45;
+    word-break: break-word;
+  }
+  .result-snippet mark, .result-title mark {
+    background: #fde68a;
+    color: #111827;
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+  .empty-state {
+    text-align: center;
+    padding: 32px 14px;
+    color: var(--search-muted);
+    font-size: 13px;
+  }
+</style>
+</head>
+<body class="nav-page search-page">
+  <div class="search-container">
+    <div class="search-header">
+      <div class="search-title">全文搜索（本地离线索引）</div>
+      <form id="searchForm" onsubmit="SearchIt(); return false;">
+        <div class="search-input-row">
+          <input id="keyword" class="search-input" type="search" placeholder="输入关键词……" autocomplete="off">
+          <button type="submit" class="btn btn-primary">搜索</button>
+        </div>
+        <div class="search-controls">
+          <select id="categoryFilter" class="search-select" aria-label="按分类筛选">
+            <option value="">全部分类</option>
+          </select>
+          <button type="button" class="btn btn-secondary" onclick="SearchWithinResults()">结果内搜索</button>
+        </div>
+        <div class="search-help">
+          空格表“且”，<code>|</code> 表“或”，双引号 <code>"短语"</code> 精确匹配。
+        </div>
+      </form>
+    </div>
+    <div id="searchStatus" class="search-status" aria-live="polite">正在加载离线索引……</div>
+    <ul id="resultList" class="result-list" role="listbox" aria-label="搜索结果"></ul>
+  </div>
+
+  <script src="assets/search-index.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    var allDocs = Array.isArray(window.VentangleSearchIndex) ? window.VentangleSearchIndex : [];
+    var allCategories = Array.isArray(window.VentangleSearchCategories) ? window.VentangleSearchCategories : [];
+    var lastMatchedDocs = null;
+    var lastTerms = [];
+    var requestSeq = 0;
+
+    var keywordInput = document.getElementById("keyword");
+    var categorySelect = document.getElementById("categoryFilter");
+    var statusEl = document.getElementById("searchStatus");
+    var listEl = document.getElementById("resultList");
+
+    function escapeHtml(str) {
+      return String(str || "").replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    }
+
+    function escapeRegExp(str) {
+      return String(str || "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function populateCategories() {
+      var cats = allCategories.length ? allCategories : Array.from(new Set(allDocs.map(function (d) { return d.category; }))).sort();
+      cats.forEach(function (cat) {
+        if (!cat) return;
+        var opt = document.createElement("option");
+        opt.value = cat;
+        opt.textContent = cat;
+        categorySelect.appendChild(opt);
+      });
+    }
+
+    function parseQuery(raw) {
+      var str = String(raw || "").trim();
+      if (!str) return { groups: [], highlightWords: [] };
+      // Split by | for OR groups; within each group, quoted phrases and whitespace tokens are AND
+      var orParts = str.split("|").map(function (s) { return s.trim(); }).filter(Boolean);
+      var groups = [];
+      var words = [];
+      orParts.forEach(function (part) {
+        var tokens = [];
+        var re = /"([^"]+)"|(\S+)/g;
+        var m;
+        while ((m = re.exec(part)) !== null) {
+          var tok = (m[1] || m[2] || "").trim();
+          if (tok) {
+            tokens.push(tok.toLowerCase());
+            if (words.indexOf(tok) === -1) words.push(tok);
+          }
+        }
+        if (tokens.length) groups.push(tokens);
+      });
+      return { groups: groups, highlightWords: words };
+    }
+
+    function scoreDoc(doc, parsed) {
+      var titleLow = doc._titleLow;
+      var textLow = doc._textLow;
+      var pathLow = doc._pathLow;
+      var matchedAnyGroup = false;
+      var score = 0;
+
+      for (var g = 0; g < parsed.groups.length; g++) {
+        var tokens = parsed.groups[g];
+        var ok = true;
+        var gScore = 0;
+        for (var i = 0; i < tokens.length; i++) {
+          var tok = tokens[i];
+          var inTitle = titleLow.indexOf(tok) !== -1;
+          var inPath = pathLow.indexOf(tok) !== -1;
+          var inText = textLow.indexOf(tok) !== -1;
+          if (!inTitle && !inPath && !inText) {
+            ok = false;
+            break;
+          }
+          if (inTitle) gScore += 10;
+          if (inPath) gScore += 4;
+          if (inText) gScore += 2;
+        }
+        if (ok) {
+          matchedAnyGroup = true;
+          score += gScore;
+        }
+      }
+      return matchedAnyGroup ? score : 0;
+    }
+
+    function makeSnippet(text, words) {
+      var raw = String(text || "");
+      if (!raw) return "";
+      var pos = -1;
+      for (var i = 0; i < words.length; i++) {
+        var idx = raw.toLowerCase().indexOf(words[i].toLowerCase());
+        if (idx !== -1 && (pos === -1 || idx < pos)) pos = idx;
+      }
+      var start = pos === -1 ? 0 : Math.max(0, pos - 36);
+      var end = Math.min(raw.length, start + 140);
+      var slice = (start > 0 ? "…" : "") + raw.slice(start, end) + (end < raw.length ? "…" : "");
+      return highlightHtml(slice, words);
+    }
+
+    function highlightHtml(text, words) {
+      var safe = escapeHtml(text);
+      if (!words || !words.length) return safe;
+      var sorted = words.slice().sort(function (a, b) { return b.length - a.length; });
+      var re = new RegExp("(" + sorted.map(escapeRegExp).join("|") + ")", "gi");
+      return safe.replace(re, "<mark>$1</mark>");
+    }
+
+    function navigateToDoc(doc) {
+      requestSeq += 1;
+      var targetUrl = doc.url;
+      try {
+        window.parent.postMessage({
+          type: "webhelp-search-navigate",
+          requestId: "local-" + requestSeq,
+          url: targetUrl,
+          words: lastTerms
+        }, "*");
+      } catch (e) {
+        if (window.parent && window.parent.WebHelpShell) {
+          window.parent.WebHelpShell.navigate(targetUrl);
+        }
+      }
+    }
+
+    function renderResults(docs, words) {
+      listEl.innerHTML = "";
+      if (!docs.length) {
+        listEl.innerHTML = '<li class="empty-state">未找到匹配的条目，请尝试其他关键词或切换分类。</li>';
+        return;
+      }
+      var limit = Math.min(docs.length, 200);
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < limit; i++) {
+        (function (doc) {
+          var li = document.createElement("li");
+          li.className = "result-item";
+          li.tabIndex = 0;
+          li.dataset.url = doc.url;
+          li.innerHTML =
+            '<div class="result-title">' + highlightHtml(doc.title, words) + "</div>" +
+            '<div class="result-path">' + escapeHtml(doc.category + " › " + doc.path) + "</div>" +
+            '<div class="result-snippet">' + makeSnippet(doc.text, words) + "</div>";
+          li.addEventListener("click", function () {
+            Array.prototype.forEach.call(listEl.querySelectorAll(".result-item.selected"), function (el) {
+              el.classList.remove("selected");
+            });
+            li.classList.add("selected");
+            navigateToDoc(doc);
+          });
+          li.addEventListener("keydown", function (ev) {
+            if (ev.key === "Enter" || ev.key === " ") {
+              ev.preventDefault();
+              li.click();
+            }
+          });
+          frag.appendChild(li);
+        })(docs[i]);
+      }
+      listEl.appendChild(frag);
+    }
+
+    function runSearch(withinCurrent) {
+      var raw = keywordInput.value.trim();
+      var cat = categorySelect.value;
+      var pool = (withinCurrent && Array.isArray(lastMatchedDocs)) ? lastMatchedDocs : allDocs;
+
+      if (!raw && !cat) {
+        lastMatchedDocs = null;
+        lastTerms = [];
+        statusEl.textContent = "已加载 " + allDocs.length + " 篇本地文档，请输入关键词开始搜索。";
+        listEl.innerHTML = '<li class="empty-state">输入关键词或选择分类以检索规则书全文。</li>';
+        return;
+      }
+
+      var parsed = parseQuery(raw);
+      lastTerms = parsed.highlightWords;
+
+      var scored = [];
+      for (var i = 0; i < pool.length; i++) {
+        var doc = pool[i];
+        if (cat && doc.category !== cat) continue;
+        var s = parsed.groups.length ? scoreDoc(doc, parsed) : 1;
+        if (s > 0) scored.push({ doc: doc, score: s });
+      }
+      scored.sort(function (a, b) { return b.score - a.score; });
+      var matched = scored.map(function (x) { return x.doc; });
+      lastMatchedDocs = matched;
+
+      var shown = Math.min(matched.length, 200);
+      statusEl.textContent = matched.length > shown
+        ? "找到 " + matched.length + " 条结果（显示前 " + shown + " 条）"
+        : "找到 " + matched.length + " 条结果";
+      renderResults(matched, parsed.highlightWords);
+    }
+
+    window.SearchIt = function () { runSearch(false); };
+    window.SearchWithinResults = function () { runSearch(true); };
+
+    allDocs.forEach(function (doc) {
+      doc._titleLow = String(doc.title || "").toLowerCase();
+      doc._textLow = String(doc.text || "").toLowerCase();
+      doc._pathLow = String(doc.path || "").toLowerCase();
+    });
+
+    populateCategories();
+    categorySelect.addEventListener("change", function () { runSearch(false); });
+
+    var initQ = "";
+    try {
+      initQ = new URL(window.location.href).searchParams.get("q") || "";
+    } catch (e) {}
+    if (initQ) {
+      keywordInput.value = initQ;
+      runSearch(false);
+    } else {
+      statusEl.textContent = "已加载 " + allDocs.length + " 篇本地文档（离线全文索引就绪）";
+      listEl.innerHTML = '<li class="empty-state">输入关键词或选择分类以检索《堕天特区Ventangle规则书》。</li>';
+    }
+  })();
+  </script>
+</body>
+</html>
