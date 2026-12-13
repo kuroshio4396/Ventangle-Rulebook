@@ -1,0 +1,90 @@
+<!-- coding: utf-8 -->
+<html>
+<head><meta charset="utf-8">
+<title>自定义装备与能力模板</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../stat-block.css">
+<script id="webhelpPrepaint" src="../../assets/webhelp-prepaint.js" data-webhelp-kind="topic"></script>
+<link id="webhelpTopicStyles" rel="stylesheet" href="../../assets/webhelp-topic.css">
+<link id="webhelpContentEnhanceStyles" rel="stylesheet" href="../../assets/content-enhance.css">
+<script id="webhelpContentEnhanceScript" src="../../assets/content-enhance.js" defer></script>
+<script src="../../webhelp-content-bridge.js"></script>
+</head>
+<body>
+<h2>自定义装备与能力模板</h2>
+<div class="vt-meta-bar"><span class="vt-pill">社区房规模板 · 能力 / 改造物 / 武器改装 / 敌对 NPC</span></div>
+<p>编写自创能力、装备、改造物、特制弹药或敌对 NPC 时，建议直接套用下方与全站一致的 <code>.vt-card</code> 卡片样式，保证阅读体验与三本官方规则书完全统一。</p>
+
+<h3>一、自定义能力卡片示例</h3>
+<div class="vt-card-grid">
+  <div class="vt-card">
+    <div class="vt-card-head">
+      <span class="vt-card-title">《超频神经》</span>
+      <span class="vt-card-badge">赠礼</span>
+    </div>
+    <div class="vt-card-body">
+      <p><strong>条件：</strong>已植入任意 1 项电子/赛博改造物</p>
+      <p><strong>效果：</strong>你在每场战斗的第 1 回合进行「先攻」或「移动」判定时，获得「+1」修正值。</p>
+      <p class="vt-card-flavor">比常人快上半秒的反射弧，在堕天特区足以决定生死。</p>
+    </div>
+  </div>
+  <div class="vt-card">
+    <div class="vt-card-head">
+      <span class="vt-card-title">《电磁脉冲》</span>
+      <span class="vt-card-badge">术法</span>
+    </div>
+    <div class="vt-card-body">
+      <p><strong>效果：</strong>给予零~短距离内所有「属性：机」目标 2 点「昏迷」伤害，并附加 <u>「BS：混乱1」</u>。</p>
+      <p class="vt-card-flavor">对付失控安保机械最干脆的闭嘴方式。</p>
+    </div>
+  </div>
+</div>
+
+<h3>二、自定义装备 / 改造物 / 武器改装示例</h3>
+<div class="vt-card-grid">
+  <div class="vt-card">
+    <div class="vt-card-head">
+      <span class="vt-card-title">【消音套筒】</span>
+      <span class="vt-card-badge">价格：50</span>
+    </div>
+    <div class="vt-card-body">
+      <p><strong>条件：</strong>适用武器「手枪」或「突击步枪」</p>
+      <p><strong>效果：</strong>移除所装填武器的「战斗噪音」特性；在「潜行状态」下发动攻击时，等级判定获得「+1」修正值。</p>
+      <p class="vt-card-flavor">黑市地下技师最畅销的常规改装件。</p>
+    </div>
+  </div>
+  <div class="vt-card">
+    <div class="vt-card-head">
+      <span class="vt-card-title">【应急肾上腺素】</span>
+      <span class="vt-card-badge">道具 · 价格：20</span>
+    </div>
+    <div class="vt-card-body">
+      <p><strong>效果：</strong>消耗品。战斗中可不消耗行动使用，立即恢复 3 点耐力，并使本回合业力上升 1 点。</p>
+      <p class="vt-card-flavor">透支明天的体力来熬过今晚。</p>
+    </div>
+  </div>
+</div>
+
+<h3>三、自定义敌对 NPC 数据卡示例</h3>
+<div class="vt-card-grid">
+  <div class="vt-card">
+    <div class="vt-card-head">
+      <span class="vt-card-title">黑市无人机群</span>
+      <span class="vt-card-badge">属性：机 / 暴徒 · Lv.3 / 耐力 12</span>
+    </div>
+    <div class="vt-card-body">
+      <p><strong>武器：</strong></p>
+      <ul>
+        <li>微型机枪（短~中距离 /「昏迷」2 / 战斗噪音、压制）</li>
+        <li>电击网（零~短距离 /「捕获状态1（昏迷）」）</li>
+      </ul>
+      <p><strong>能力：</strong></p>
+      <ul>
+        <li><u><em>《协同锁定》</em></u>（赠礼）每当本目标在上一回合造成伤害，下一回合等级判定获得「+1」修正值。</li>
+      </ul>
+      <p class="vt-card-flavor">被非法改造的货运无人机集群，常见于宵暗区仓库的自动防卫网。</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

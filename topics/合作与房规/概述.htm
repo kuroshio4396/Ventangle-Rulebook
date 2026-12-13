@@ -1,0 +1,39 @@
+<!-- coding: utf-8 -->
+<html>
+<head><meta charset="utf-8">
+<title>社区房规与扩展</title>
+<link rel="stylesheet" href="../style.css">
+<script id="webhelpPrepaint" src="../../assets/webhelp-prepaint.js" data-webhelp-kind="topic"></script>
+<link id="webhelpTopicStyles" rel="stylesheet" href="../../assets/webhelp-topic.css">
+<link id="webhelpContentEnhanceStyles" rel="stylesheet" href="../../assets/content-enhance.css">
+<script id="webhelpContentEnhanceScript" src="../../assets/content-enhance.js" defer></script>
+<script src="../../webhelp-content-bridge.js"></script>
+</head>
+<body>
+<h2>社区房规与扩展（HB）</h2>
+<div class="vt-meta-bar"><span class="vt-pill">房规与自定义扩展指南 · Homebrew</span></div>
+<p>本栏目用于收录跑团群体自行编写的《堕天特区 Ventangle》房规、可选机制、自定义出身/职业（倾向）、改造物、武装与敌对 NPC。所有房规条目在跨书引用时统一简写为 <strong>HB</strong>。</p>
+
+<h3>使用原则与团前共识</h3>
+<ul>
+  <li><strong>GM 裁定优先</strong>：任何房规与自创数据均须在跑团开始前获得主持人（GM）与其他玩家（PL）的一致同意，并与核心规则《共识》章节一并确认。</li>
+  <li><strong>数值平衡参考</strong>：建议严格参照核心规则书（CRB）与二扩（EXP2）的既有基准——常规改造物/武器改装定价多落在 <code>20 / 50 / 100</code> 信誉点档位；通用能力按「赠礼/天赋」「术法/法术」「仪式」三类区分使用时机与消耗；敌对 NPC 强度参照 <a href="../%E6%A0%B8%E5%BF%83%E8%A7%84%E5%88%99%E4%B9%A6/%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%A1%A3%E6%A1%88%E5%A4%B9/NPC%E7%9A%84%E8%AE%BE%E8%AE%A1.htm">NPC的设计</a> 与 <a href="../%E9%80%9F%E6%9F%A5/%E6%95%8C%E5%AF%B9NPC%E9%80%9F%E6%9F%A5.htm">万敌大全速查表</a>。</li>
+  <li><strong>清晰标注出处</strong>：自创条目请在页面顶部通过 <code>&lt;div class="vt-meta-bar"&gt;</code> 标明作者、版本与适用规则环境（如“需搭配二扩使用”）。</li>
+</ul>
+
+<h3>可用标准模板</h3>
+<table class="part">
+  <tr><th>模板页面</th><th>适用内容</th><th>说明</th></tr>
+  <tr><td><a href="%E8%87%AA%E5%AE%9A%E4%B9%89%E8%81%8C%E4%B8%9A%E6%A8%A1%E6%9D%BF.htm"><strong>自定义职业与出身模板</strong></a></td><td>自创出身、职业/倾向</td><td>包含背景设定、属性归属、能力系统、专属能力卡与 D10 经历表标准写法</td></tr>
+  <tr><td><a href="%E8%87%AA%E5%AE%9A%E4%B9%89%E8%A3%85%E5%A4%87%E4%B8%8E%E8%83%BD%E5%8A%9B%E6%A8%A1%E6%9D%BF.htm"><strong>自定义装备与能力模板</strong></a></td><td>自创能力、改造物、武器与敌对 NPC</td><td>采用与全站一致的 <code>.vt-card</code> 卡片语义结构，排版统一美观</td></tr>
+  <tr><td><a href="../%E9%80%9F%E6%9F%A5/%E5%86%85%E5%AE%B9%E6%92%B0%E5%86%99%E6%A8%A1%E6%9D%BF.htm"><strong>内容撰写模板与语义规范</strong></a></td><td>行内高亮与数据块样式</td><td>全站通用的术语/能力/装备/BS 语义标签规范</td></tr>
+</table>
+
+<h3>如何将新房规挂载到本站目录</h3>
+<ol>
+  <li>在 <code>topics/合作与房规/</code> 下新建 UTF-8 编码的 <code>.htm</code> 文件（可复制上述模板页修改）。</li>
+  <li>打开 <code>data/toc.json</code>，在「社区房规与扩展」节点的 <code>children</code> 数组中追加新条目路径。</li>
+  <li>双击运行站点根目录的 <code>重建索引与目录.bat</code>，即可自动同步目录树、索引与离线全文搜索。</li>
+</ol>
+</body>
+</html>
