@@ -3,6 +3,113 @@
 <head><meta charset="utf-8">
 <title>自动卡与电子资料</title>
 <link rel="stylesheet" href="../style.css">
+<style>
+.vt-dl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+  margin: 16px 0 22px;
+}
+.vt-dl-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px 18px;
+  border: 1px solid #bcd7f2;
+  border-top: 4px solid #1d5fa7;
+  border-radius: 10px;
+  background: #f5f9fe;
+}
+.vt-dl-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.vt-dl-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #154275;
+  margin: 0;
+}
+.vt-dl-tag {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #dbeff9;
+  color: #1b4d89;
+  white-space: nowrap;
+}
+.vt-dl-desc {
+  margin: 0 0 12px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #2b425c;
+}
+.vt-dl-meta {
+  font-size: 12.5px;
+  color: #546e8a;
+  margin-bottom: 12px;
+}
+.vt-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 8px;
+  background: #1d5fa7;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.94rem;
+  text-decoration: none !important;
+  transition: background-color 0.15s ease;
+}
+.vt-dl-btn:hover {
+  background: #164b86;
+}
+.vt-dl-tip {
+  margin: 0 0 18px;
+  padding: 11px 15px;
+  border-left: 4px solid #1d5fa7;
+  border-radius: 6px;
+  background: #f3f7fc;
+  font-size: 0.92rem;
+  color: #2b425c;
+}
+html[data-webhelp-theme="dark"] .vt-dl-card {
+  background: #142235;
+  border-color: #2a486d;
+  border-top-color: #5fa0f5;
+}
+html[data-webhelp-theme="dark"] .vt-dl-title {
+  color: #e4effc;
+}
+html[data-webhelp-theme="dark"] .vt-dl-tag {
+  background: #1e3758;
+  color: #9ecbff;
+}
+html[data-webhelp-theme="dark"] .vt-dl-desc,
+html[data-webhelp-theme="dark"] .vt-dl-tip {
+  color: #c8daef;
+}
+html[data-webhelp-theme="dark"] .vt-dl-meta {
+  color: #8ba8c8;
+}
+html[data-webhelp-theme="dark"] .vt-dl-tip {
+  background: #112033;
+  border-left-color: #5fa0f5;
+}
+html[data-webhelp-theme="dark"] .vt-dl-btn {
+  background: #3b7dd3;
+}
+html[data-webhelp-theme="dark"] .vt-dl-btn:hover {
+  background: #5192e5;
+}
+</style>
 <script id="webhelpPrepaint" src="../../assets/webhelp-prepaint.js" data-webhelp-kind="topic"></script>
 <link id="webhelpTopicStyles" rel="stylesheet" href="../../assets/webhelp-topic.css">
 <link id="webhelpContentEnhanceStyles" rel="stylesheet" href="../../assets/content-enhance.css">
@@ -11,17 +118,47 @@
 </head>
 <body>
 <h2>自动卡与电子资料</h2>
-<div class="vt-meta-bar"><span class="vt-pill">配套电子资源与自动人物卡清单</span></div>
-<p>以下列出《堕天特区 Ventangle》常用配套电子规则书、自动车卡表格与立绘资料参考清单，供跑团同好本地整理与核对版本：</p>
+<div class="vt-meta-bar"><span class="vt-pill">在线直链下载 · LV6 自动人物卡（哈基米版 / GPT 版）</span></div>
+
+<h3>一、自动人物卡在线下载（XLSX）</h3>
+<p>以下两份社区改良版 <strong>LV6 自动人物卡（v1.3）</strong> 已直接托管在本站点，点击下方按钮即可下载到本地，用于《堕天特区 Ventangle》跑团建卡与数据结算：</p>
+
+<div class="vt-dl-grid">
+  <div class="vt-dl-card">
+    <div>
+      <div class="vt-dl-head">
+        <p class="vt-dl-title">自动人物卡 · 哈基米版</p>
+        <span class="vt-dl-tag">LV6 v1.3 · 322 KB</span>
+      </div>
+      <p class="vt-dl-desc">轻量化哈基米改良版自动人物卡，体积小巧、打开迅速，适合日常建卡与线上跑团快速填写。</p>
+      <div class="vt-dl-meta">文件名：<code>ventangle自动卡LV6版v1.3_哈基米版.xlsx</code></div>
+    </div>
+    <a class="vt-dl-btn" href="downloads/ventangle%E8%87%AA%E5%8A%A8%E5%8D%A1LV6%E7%89%88v1.3_%E5%93%88%E5%9F%BA%E7%B1%B3%E7%89%88.xlsx" download="ventangle自动卡LV6版v1.3_哈基米版.xlsx">下载哈基米版自动卡（.xlsx）</a>
+  </div>
+
+  <div class="vt-dl-card">
+    <div>
+      <div class="vt-dl-head">
+        <p class="vt-dl-title">自动人物卡 · GPT 版</p>
+        <span class="vt-dl-tag">LV6 v1.3 · 2.50 MB</span>
+      </div>
+      <p class="vt-dl-desc">GPT 改良版自动人物卡，内含更完整的联动表格与数据辅助功能，便于综合查询与自动核算。</p>
+      <div class="vt-dl-meta">文件名：<code>ventangle自动卡LV6版v1.3_GPT版.xlsx</code></div>
+    </div>
+    <a class="vt-dl-btn" href="downloads/ventangle%E8%87%AA%E5%8A%A8%E5%8D%A1LV6%E7%89%88v1.3_GPT%E7%89%88.xlsx" download="ventangle自动卡LV6版v1.3_GPT版.xlsx">下载 GPT 版自动卡（.xlsx）</a>
+  </div>
+</div>
+
+<p class="vt-dl-tip"><strong>使用提示：</strong>建议使用 <strong>Microsoft Excel</strong> 或 <strong>WPS 表格</strong> 桌面端打开 <code>.xlsx</code> 自动卡，以保证下拉菜单、自动公式与排版样式正常生效。仅限跑团同好非盈利交流使用。</p>
+
+<h3>二、配套电子资料版本参考清单</h3>
 <table class="part">
-  <tr><th>文件名</th><th>类型</th><th>说明</th></tr>
-  <tr><td><code>ventangle_规则书_v1.0.2(1).pdf</code></td><td>核心规则书</td><td>228 页，包含前言、6 大档案夹与范例剧本</td></tr>
-  <tr><td><code>二扩目录1.0(1).pdf</code></td><td>规则扩展</td><td>98 页，含 System / Hunter's / Tactics / Expansion / Enemy 五大档案夹</td></tr>
-  <tr><td><code>神魔智2.1(1).pdf</code></td><td>区域设定</td><td>114 页，含漫游/恋爱规则、神魔智街史与 11~66 地点志</td></tr>
-  <tr><td><code>ventangle自动卡LV6版v1.3.xlsx</code></td><td>自动卡</td><td>原版 LV6 自动人物卡</td></tr>
-  <tr><td><code>ventangle自动卡LV6版v1.3_GPT版.xlsx</code></td><td>自动卡</td><td>GPT 改良版自动人物卡</td></tr>
-  <tr><td><code>ventangle自动卡LV6版v1.3_哈基米版.xlsx</code></td><td>自动卡</td><td>哈基米改良版自动人物卡</td></tr>
-  <tr><td><code>人物图片_P19-62/</code></td><td>立绘资源</td><td>核心规则模板追猎者人物立绘目录</td></tr>
+  <tr><th>文件名</th><th>类型</th><th>说明与获取</th></tr>
+  <tr><td><code>ventangle自动卡LV6版v1.3_哈基米版.xlsx</code></td><td>自动卡</td><td>哈基米改良版 LV6 自动人物卡（<a href="downloads/ventangle%E8%87%AA%E5%8A%A8%E5%8D%A1LV6%E7%89%88v1.3_%E5%93%88%E5%9F%BA%E7%B1%B3%E7%89%88.xlsx" download="ventangle自动卡LV6版v1.3_哈基米版.xlsx"><strong>点击下载</strong></a>）</td></tr>
+  <tr><td><code>ventangle自动卡LV6版v1.3_GPT版.xlsx</code></td><td>自动卡</td><td>GPT 改良版 LV6 自动人物卡（<a href="downloads/ventangle%E8%87%AA%E5%8A%A8%E5%8D%A1LV6%E7%89%88v1.3_GPT%E7%89%88.xlsx" download="ventangle自动卡LV6版v1.3_GPT版.xlsx"><strong>点击下载</strong></a>）</td></tr>
+  <tr><td><code>ventangle_规则书_v1.0.2(1).pdf</code></td><td>核心规则书</td><td>228 页，本站已全文收录（见左侧「堕天特区核心规则书」）</td></tr>
+  <tr><td><code>神魔智2.1(1).pdf</code></td><td>区域设定</td><td>114 页，本站已全文收录（见左侧「区域设定：神魔智街」）</td></tr>
+  <tr><td><code>二扩目录1.0(1).pdf</code></td><td>规则扩展</td><td>98 页，本站已全文收录（见左侧「规则扩展：二扩」）</td></tr>
 </table>
 </body>
 </html>
